@@ -1,0 +1,15 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.ruff_cache/
+.ipynb_checkpoints/
+*.safetensors
+*.pt
+*.zip
+runs/
+weights/
+dakshina_dataset_v1.0/
+*.egg-info/
+build/
+dist/

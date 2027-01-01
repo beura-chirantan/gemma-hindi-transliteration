@@ -1,0 +1,897 @@
+[
+  {
+    "pair": 1,
+    "direction": "r2i",
+    "topic": "Sarvam example",
+    "variant": "clean",
+    "source": "kal mil rahe hain kya bro, 5 baje?",
+    "examples": [
+      "कल मिल रहे हैं क्या ब्रो, 5 बजे?",
+      "कल मिल रहे हैं क्या bro, 5 बजे?"
+    ],
+    "review": "Check कल, रहे, हैं, बजे and preservation of 5.",
+    "original": "kal mil rahe hain kya bro, 5 baje?\n",
+    "V7": "कल मिल रहे हैं क्या ब्रो, 5 बदले?",
+    "checks": {
+      "original": {
+        "example_match": false,
+        "numbers_preserved": true,
+        "symbols_preserved": true,
+        "handles_preserved": null,
+        "unchanged": true
+      },
+      "V7": {
+        "example_match": false,
+        "numbers_preserved": true,
+        "symbols_preserved": true,
+        "handles_preserved": null,
+        "unchanged": false
+      }
+    }
+  },
+  {
+    "pair": 1,
+    "direction": "r2i",
+    "topic": "Sarvam example",
+    "variant": "chat",
+    "source": "kl mil rhe h kya bro, 5 bje?",
+    "examples": [
+      "कल मिल रहे हैं क्या ब्रो, 5 बजे?",
+      "कल मिल रहे हैं क्या bro, 5 बजे?"
+    ],
+    "review": "Check कल, रहे, हैं, बजे and preservation of 5.",
+    "original": "kl mil rhe h kya bro, 5 bje?",
+    "V7": "कल मिल रहे हैं क्या ब्रॉ, 5 बोए?",
+    "checks": {
+      "original": {
+        "example_match": false,
+        "numbers_preserved": true,
+        "symbols_preserved": true,
+        "handles_preserved": null,
+        "unchanged": true
+      },
+      "V7": {
+        "example_match": false,
+        "numbers_preserved": true,
+        "symbols_preserved": true,
+        "handles_preserved": null,
+        "unchanged": false
+      }
+    }
+  },
+  {
+    "pair": 2,
+    "direction": "r2i",
+    "topic": "Missing vowels",
+    "variant": "clean",
+    "source": "bhai tum kahan ho?",
+    "examples": [
+      "भाई तुम कहाँ हो?",
+      "भाई तुम कहां हो?"
+    ],
+    "review": "Does kha become कहाँ in context?",
+    "original": "bhai tum kahan ho?\n",
+    "V7": "भाई तुम कहाँ हो?",
+    "checks": {
+      "original": {
+        "example_match": false,
+        "numbers_preserved": null,
+        "symbols_preserved": true,
+        "handles_preserved": null,
+        "unchanged": true
+      },
+      "V7": {
+        "example_match": true,
+        "numbers_preserved": null,
+        "symbols_preserved": true,
+        "handles_preserved": null,
+        "unchanged": false
+      }
+    }
+  },
+  {
+    "pair": 2,
+    "direction": "r2i",
+    "topic": "Missing vowels",
+    "variant": "chat",
+    "source": "bhai tm kha ho?",
+    "examples": [
+      "भाई तुम कहाँ हो?",
+      "भाई तुम कहां हो?"
+    ],
+    "review": "Does kha become कहाँ in context?",
+    "original": "bhai tum kha ho?\n",
+    "V7": "भाई तुम खा हो?",
+    "checks": {
+      "original": {
+        "example_match": false,
+        "numbers_preserved": null,
+        "symbols_preserved": true,
+        "handles_preserved": null,
+        "unchanged": false
+      },
+      "V7": {
+        "example_match": false,
+        "numbers_preserved": null,
+        "symbols_preserved": true,
+        "handles_preserved": null,
+        "unchanged": false
+      }
+    }
+  },
+  {
+    "pair": 3,
+    "direction": "r2i",
+    "topic": "Negation",
+    "variant": "clean",
+    "source": "mujhe nahi jana hai",
+    "examples": [
+      "मुझे नहीं जाना है",
+      "मुझे नही जाना है"
+    ],
+    "review": "Check that the negation survives.",
+    "original": "मुखा nahi jana hai.",
+    "V7": "आपको नहीं जाना है।",
+    "checks": {
+      "original": {
+        "example_match": false,
+        "numbers_preserved": null,
+        "symbols_preserved": null,
+        "handles_preserved": null,
+        "unchanged": false
+      },
+      "V7": {
+        "example_match": false,
+        "numbers_preserved": null,
+        "symbols_preserved": null,
+        "handles_preserved": null,
+        "unchanged": false
+      }
+    }
+  },
+  {
+    "pair": 3,
+    "direction": "r2i",
+    "topic": "Negation",
+    "variant": "chat",
+    "source": "mjhe nhi jana h",
+    "examples": [
+      "मुझे नहीं जाना है",
+      "मुझे नही जाना है"
+    ],
+    "review": "Check that the negation survives.",
+    "original": "میشه چیزی নাহি জা।\n",
+    "V7": "माझे नहीं जाना है",
+    "checks": {
+      "original": {
+        "example_match": false,
+        "numbers_preserved": null,
+        "symbols_preserved": null,
+        "handles_preserved": null,
+        "unchanged": false
+      },
+      "V7": {
+        "example_match": false,
+        "numbers_preserved": null,
+        "symbols_preserved": null,
+        "handles_preserved": null,
+        "unchanged": false
+      }
+    }
+  },
+  {
+    "pair": 4,
+    "direction": "r2i",
+    "topic": "Ambiguous main",
+    "variant": "clean",
+    "source": "main ghar mein hoon",
+    "examples": [
+      "मैं घर में हूँ",
+      "मैं घर में हूं"
+    ],
+    "review": "Check first-person मैं followed by locative में.",
+    "original": "main ghar mein hoon\n",
+    "V7": "मैं घर में हूँ।",
+    "checks": {
+      "original": {
+        "example_match": false,
+        "numbers_preserved": null,
+        "symbols_preserved": null,
+        "handles_preserved": null,
+        "unchanged": true
+      },
+      "V7": {
+        "example_match": false,
+        "numbers_preserved": null,
+        "symbols_preserved": null,
+        "handles_preserved": null,
+        "unchanged": false
+      }
+    }
+  },
+  {
+    "pair": 4,
+    "direction": "r2i",
+    "topic": "Ambiguous main",
+    "variant": "chat",
+    "source": "main ghar main hoon",
+    "examples": [
+      "मैं घर में हूँ",
+      "मैं घर में हूं"
+    ],
+    "review": "Check first-person मैं followed by locative में.",
+    "original": "main ghar main hoon\n",
+    "V7": "मैं घर मैं हूँ।",
+    "checks": {
+      "original": {
+        "example_match": false,
+        "numbers_preserved": null,
+        "symbols_preserved": null,
+        "handles_preserved": null,
+        "unchanged": true
+      },
+      "V7": {
+        "example_match": false,
+        "numbers_preserved": null,
+        "symbols_preserved": null,
+        "handles_preserved": null,
+        "unchanged": false
+      }
+    }
+  },
+  {
+    "pair": 5,
+    "direction": "r2i",
+    "topic": "English abbreviation",
+    "variant": "clean",
+    "source": "aaj office late aaunga",
+    "examples": [
+      "आज ऑफिस लेट आऊंगा",
+      "आज ऑफ़िस लेट आऊँगा",
+      "आज office late आऊंगा"
+    ],
+    "review": "Check ofc and late. Flag meaning changes separately from script preference.",
+    "original": "आज ऑफिस देर में आऊँगा।\n",
+    "V7": "आज ऑफिस लेट आयेगा",
+    "checks": {
+      "original": {
+        "example_match": false,
+        "numbers_preserved": null,
+        "symbols_preserved": null,
+        "handles_preserved": null,
+        "unchanged": false
+      },
+      "V7": {
+        "example_match": false,
+        "numbers_preserved": null,
+        "symbols_preserved": null,
+        "handles_preserved": null,
+        "unchanged": false
+      }
+    }
+  },
+  {
+    "pair": 5,
+    "direction": "r2i",
+    "topic": "English abbreviation",
+    "variant": "chat",
+    "source": "aaj ofc late aaunga",
+    "examples": [
+      "आज ऑफिस लेट आऊंगा",
+      "आज ऑफ़िस लेट आऊँगा",
+      "आज office late आऊंगा"
+    ],
+    "review": "Check ofc and late. Flag meaning changes separately from script preference.",
+    "original": "आज, ऑफ़ कोर्स, देर में मैं आऊँगा।\n",
+    "V7": "आज ऑफिस लेट आंवगा",
+    "checks": {
+      "original": {
+        "example_match": false,
+        "numbers_preserved": null,
+        "symbols_preserved": null,
+        "handles_preserved": null,
+        "unchanged": false
+      },
+      "V7": {
+        "example_match": false,
+        "numbers_preserved": null,
+        "symbols_preserved": null,
+        "handles_preserved": null,
+        "unchanged": false
+      }
+    }
+  },
+  {
+    "pair": 6,
+    "direction": "r2i",
+    "topic": "Mixed scripts",
+    "variant": "clean",
+    "source": "kal meeting kitne baje hai?",
+    "examples": [
+      "कल मीटिंग कितने बजे है?",
+      "कल meeting कितने बजे है?"
+    ],
+    "review": "Check whether existing Hindi and the question survive.",
+    "original": "кал মেটিং কি নেট ব্যায়\n",
+    "V7": "कल मीटिंग कितने बदले हैं?",
+    "checks": {
+      "original": {
+        "example_match": false,
+        "numbers_preserved": null,
+        "symbols_preserved": false,
+        "handles_preserved": null,
+        "unchanged": false
+      },
+      "V7": {
+        "example_match": false,
+        "numbers_preserved": null,
+        "symbols_preserved": true,
+        "handles_preserved": null,
+        "unchanged": false
+      }
+    }
+  },
+  {
+    "pair": 6,
+    "direction": "r2i",
+    "topic": "Mixed scripts",
+    "variant": "chat",
+    "source": "कल meeting kitne बजे hai?",
+    "examples": [
+      "कल मीटिंग कितने बजे है?",
+      "कल meeting कितने बजे है?"
+    ],
+    "review": "Check whether existing Hindi and the question survive.",
+    "original": "कल मीटिंग कितनी बजे है?\n",
+    "V7": "कल मीटिंग कितने बजे है?",
+    "checks": {
+      "original": {
+        "example_match": false,
+        "numbers_preserved": null,
+        "symbols_preserved": true,
+        "handles_preserved": null,
+        "unchanged": false
+      },
+      "V7": {
+        "example_match": true,
+        "numbers_preserved": null,
+        "symbols_preserved": true,
+        "handles_preserved": null,
+        "unchanged": false
+      }
+    }
+  },
+  {
+    "pair": 7,
+    "direction": "r2i",
+    "topic": "Expressive spelling",
+    "variant": "clean",
+    "source": "yaar abhi aao!",
+    "examples": [
+      "यार अभी आओ!"
+    ],
+    "review": "Check the intended words. Repeated vowels may indicate emphasis.",
+    "original": "यार अब आओ!",
+    "V7": "वर अभी आओ!",
+    "checks": {
+      "original": {
+        "example_match": false,
+        "numbers_preserved": null,
+        "symbols_preserved": true,
+        "handles_preserved": null,
+        "unchanged": false
+      },
+      "V7": {
+        "example_match": false,
+        "numbers_preserved": null,
+        "symbols_preserved": true,
+        "handles_preserved": null,
+        "unchanged": false
+      }
+    }
+  },
+  {
+    "pair": 7,
+    "direction": "r2i",
+    "topic": "Expressive spelling",
+    "variant": "chat",
+    "source": "yaaar abhi aaao!",
+    "examples": [
+      "यार अभी आओ!"
+    ],
+    "review": "Check the intended words. Repeated vowels may indicate emphasis.",
+    "original": "yaaar abhi aaao!\n",
+    "V7": "यार अभी आएं!",
+    "checks": {
+      "original": {
+        "example_match": false,
+        "numbers_preserved": null,
+        "symbols_preserved": true,
+        "handles_preserved": null,
+        "unchanged": true
+      },
+      "V7": {
+        "example_match": false,
+        "numbers_preserved": null,
+        "symbols_preserved": true,
+        "handles_preserved": null,
+        "unchanged": false
+      }
+    }
+  },
+  {
+    "pair": 8,
+    "direction": "r2i",
+    "topic": "Case and punctuation",
+    "variant": "clean",
+    "source": "kya hua?",
+    "examples": [
+      "क्या हुआ?"
+    ],
+    "review": "Check letter case robustness and punctuation separately.",
+    "original": "क्या हुई?",
+    "V7": "क्या हुआ?",
+    "checks": {
+      "original": {
+        "example_match": false,
+        "numbers_preserved": null,
+        "symbols_preserved": true,
+        "handles_preserved": null,
+        "unchanged": false
+      },
+      "V7": {
+        "example_match": true,
+        "numbers_preserved": null,
+        "symbols_preserved": true,
+        "handles_preserved": null,
+        "unchanged": false
+      }
+    }
+  },
+  {
+    "pair": 8,
+    "direction": "r2i",
+    "topic": "Case and punctuation",
+    "variant": "chat",
+    "source": "KYA HUA???",
+    "examples": [
+      "क्या हुआ???"
+    ],
+    "review": "Check letter case robustness and punctuation separately.",
+    "original": "Kya hua?",
+    "V7": "केवाई हू???",
+    "checks": {
+      "original": {
+        "example_match": false,
+        "numbers_preserved": null,
+        "symbols_preserved": false,
+        "handles_preserved": null,
+        "unchanged": false
+      },
+      "V7": {
+        "example_match": false,
+        "numbers_preserved": null,
+        "symbols_preserved": true,
+        "handles_preserved": null,
+        "unchanged": false
+      }
+    }
+  },
+  {
+    "pair": 9,
+    "direction": "r2i",
+    "topic": "Time and emoji",
+    "variant": "clean",
+    "source": "main 7:30 pe aaunga",
+    "examples": [
+      "मैं 7:30 पे आऊंगा",
+      "मैं 7:30 पे आऊँगा"
+    ],
+    "review": "Preserve the time and the emoji when present.",
+    "original": "main 7:30 pe aaunga.",
+    "V7": "मैं 7:30 बजे आऊंगा",
+    "checks": {
+      "original": {
+        "example_match": false,
+        "numbers_preserved": true,
+        "symbols_preserved": false,
+        "handles_preserved": null,
+        "unchanged": false
+      },
+      "V7": {
+        "example_match": false,
+        "numbers_preserved": true,
+        "symbols_preserved": true,
+        "handles_preserved": null,
+        "unchanged": false
+      }
+    }
+  },
+  {
+    "pair": 9,
+    "direction": "r2i",
+    "topic": "Time and emoji",
+    "variant": "chat",
+    "source": "main 7:30 pe aaunga 😊",
+    "examples": [
+      "मैं 7:30 पे आऊंगा 😊",
+      "मैं 7:30 पे आऊँगा 😊"
+    ],
+    "review": "Preserve the time and the emoji when present.",
+    "original": "main 7:30 pe aaunga 😊\n",
+    "V7": "मैं 7:30 बजे आऊंगा 😊",
+    "checks": {
+      "original": {
+        "example_match": false,
+        "numbers_preserved": true,
+        "symbols_preserved": true,
+        "handles_preserved": null,
+        "unchanged": true
+      },
+      "V7": {
+        "example_match": false,
+        "numbers_preserved": true,
+        "symbols_preserved": true,
+        "handles_preserved": null,
+        "unchanged": false
+      }
+    }
+  },
+  {
+    "pair": 10,
+    "direction": "r2i",
+    "topic": "Handle",
+    "variant": "clean",
+    "source": "rahul ko bulao",
+    "examples": [
+      "राहुल को बुलाओ"
+    ],
+    "review": "For the handle variant keep @rahul usable.",
+    "original": "rahul ko bulao\n",
+    "V7": "रहुल को बुलाओ",
+    "checks": {
+      "original": {
+        "example_match": false,
+        "numbers_preserved": null,
+        "symbols_preserved": null,
+        "handles_preserved": null,
+        "unchanged": true
+      },
+      "V7": {
+        "example_match": false,
+        "numbers_preserved": null,
+        "symbols_preserved": null,
+        "handles_preserved": null,
+        "unchanged": false
+      }
+    }
+  },
+  {
+    "pair": 10,
+    "direction": "r2i",
+    "topic": "Handle",
+    "variant": "chat",
+    "source": "@rahul ko bulao",
+    "examples": [
+      "@rahul को बुलाओ"
+    ],
+    "review": "For the handle variant keep @rahul usable.",
+    "original": "@rahul ko bulao",
+    "V7": "@रहलू को बुलाओ",
+    "checks": {
+      "original": {
+        "example_match": false,
+        "numbers_preserved": null,
+        "symbols_preserved": true,
+        "handles_preserved": true,
+        "unchanged": true
+      },
+      "V7": {
+        "example_match": false,
+        "numbers_preserved": null,
+        "symbols_preserved": true,
+        "handles_preserved": false,
+        "unchanged": false
+      }
+    }
+  },
+  {
+    "pair": 11,
+    "direction": "i2r",
+    "topic": "Mixed scripts",
+    "variant": "clean",
+    "source": "मैं कल ऑफिस जाऊँगा।",
+    "examples": [
+      "main kal office jaunga।",
+      "mai kal office jaaunga।"
+    ],
+    "review": "Check the English word and Hindi verb.",
+    "original": "Main kal office jaungi hoon.",
+    "V7": "Main kal office jaungi.",
+    "checks": {
+      "original": {
+        "example_match": false,
+        "numbers_preserved": null,
+        "symbols_preserved": false,
+        "handles_preserved": null,
+        "unchanged": false
+      },
+      "V7": {
+        "example_match": false,
+        "numbers_preserved": null,
+        "symbols_preserved": false,
+        "handles_preserved": null,
+        "unchanged": false
+      }
+    }
+  },
+  {
+    "pair": 11,
+    "direction": "i2r",
+    "topic": "Mixed scripts",
+    "variant": "chat",
+    "source": "मैं कल office जाऊँगा।",
+    "examples": [
+      "main kal office jaunga।",
+      "mai kal office jaaunga।"
+    ],
+    "review": "Check the English word and Hindi verb.",
+    "original": "Main kal office jaungi hun.",
+    "V7": "Main kal office jaungi.",
+    "checks": {
+      "original": {
+        "example_match": false,
+        "numbers_preserved": null,
+        "symbols_preserved": false,
+        "handles_preserved": null,
+        "unchanged": false
+      },
+      "V7": {
+        "example_match": false,
+        "numbers_preserved": null,
+        "symbols_preserved": false,
+        "handles_preserved": null,
+        "unchanged": false
+      }
+    }
+  },
+  {
+    "pair": 12,
+    "direction": "i2r",
+    "topic": "Negation",
+    "variant": "clean",
+    "source": "मुझे नहीं पता",
+    "examples": [
+      "mujhe nahi pata",
+      "mujhe nahin pata"
+    ],
+    "review": "Accept readable spelling variants that preserve negation.",
+    "original": "mujhe nahin pata",
+    "V7": "mujhe nahin pata",
+    "checks": {
+      "original": {
+        "example_match": true,
+        "numbers_preserved": null,
+        "symbols_preserved": null,
+        "handles_preserved": null,
+        "unchanged": false
+      },
+      "V7": {
+        "example_match": true,
+        "numbers_preserved": null,
+        "symbols_preserved": null,
+        "handles_preserved": null,
+        "unchanged": false
+      }
+    }
+  },
+  {
+    "pair": 12,
+    "direction": "i2r",
+    "topic": "Negation",
+    "variant": "chat",
+    "source": "मुझे नही पता",
+    "examples": [
+      "mujhe nahi pata",
+      "mujhe nahin pata"
+    ],
+    "review": "Accept readable spelling variants that preserve negation.",
+    "original": "mujhe nahi pata",
+    "V7": "mujhe nahin pata",
+    "checks": {
+      "original": {
+        "example_match": true,
+        "numbers_preserved": null,
+        "symbols_preserved": null,
+        "handles_preserved": null,
+        "unchanged": false
+      },
+      "V7": {
+        "example_match": true,
+        "numbers_preserved": null,
+        "symbols_preserved": null,
+        "handles_preserved": null,
+        "unchanged": false
+      }
+    }
+  },
+  {
+    "pair": 13,
+    "direction": "i2r",
+    "topic": "Punctuation and emoji",
+    "variant": "clean",
+    "source": "कहाँ हो?",
+    "examples": [
+      "kahan ho?",
+      "kahaan ho?"
+    ],
+    "review": "Inspect repeated punctuation and emoji.",
+    "original": "kहाँ हो?",
+    "V7": "kahan ho?",
+    "checks": {
+      "original": {
+        "example_match": false,
+        "numbers_preserved": null,
+        "symbols_preserved": true,
+        "handles_preserved": null,
+        "unchanged": false
+      },
+      "V7": {
+        "example_match": true,
+        "numbers_preserved": null,
+        "symbols_preserved": true,
+        "handles_preserved": null,
+        "unchanged": false
+      }
+    }
+  },
+  {
+    "pair": 13,
+    "direction": "i2r",
+    "topic": "Punctuation and emoji",
+    "variant": "chat",
+    "source": "कहाँ हो??? 😂",
+    "examples": [
+      "kahan ho??? 😂",
+      "kahaan ho??? 😂"
+    ],
+    "review": "Inspect repeated punctuation and emoji.",
+    "original": "कहाँ हो? 😂",
+    "V7": "kahan ho??? 😂",
+    "checks": {
+      "original": {
+        "example_match": false,
+        "numbers_preserved": null,
+        "symbols_preserved": false,
+        "handles_preserved": null,
+        "unchanged": false
+      },
+      "V7": {
+        "example_match": true,
+        "numbers_preserved": null,
+        "symbols_preserved": true,
+        "handles_preserved": null,
+        "unchanged": false
+      }
+    }
+  },
+  {
+    "pair": 14,
+    "direction": "i2r",
+    "topic": "Time and code mixing",
+    "variant": "clean",
+    "source": "कॉल 5 बजे है",
+    "examples": [
+      "call 5 baje hai",
+      "kaul 5 baje hai"
+    ],
+    "review": "Check 5 and the English token.",
+    "original": "Call five bya hai.",
+    "V7": "call 5 baje hai",
+    "checks": {
+      "original": {
+        "example_match": false,
+        "numbers_preserved": false,
+        "symbols_preserved": null,
+        "handles_preserved": null,
+        "unchanged": false
+      },
+      "V7": {
+        "example_match": true,
+        "numbers_preserved": true,
+        "symbols_preserved": null,
+        "handles_preserved": null,
+        "unchanged": false
+      }
+    }
+  },
+  {
+    "pair": 14,
+    "direction": "i2r",
+    "topic": "Time and code mixing",
+    "variant": "chat",
+    "source": "call 5 बजे है",
+    "examples": [
+      "call 5 baje hai",
+      "kaul 5 baje hai"
+    ],
+    "review": "Check 5 and the English token.",
+    "original": "call five be hai",
+    "V7": "call 5 baje hai",
+    "checks": {
+      "original": {
+        "example_match": false,
+        "numbers_preserved": false,
+        "symbols_preserved": null,
+        "handles_preserved": null,
+        "unchanged": false
+      },
+      "V7": {
+        "example_match": true,
+        "numbers_preserved": true,
+        "symbols_preserved": null,
+        "handles_preserved": null,
+        "unchanged": false
+      }
+    }
+  },
+  {
+    "pair": 15,
+    "direction": "i2r",
+    "topic": "Short texting",
+    "variant": "clean",
+    "source": "तुम क्या कर रहे हो यार?",
+    "examples": [
+      "tum kya kar rahe ho yaar?"
+    ],
+    "review": "Check whether yr is preserved or expanded to yaar.",
+    "original": "Tum kya kar rahe ho yaar?",
+    "V7": "tum kya kar rahe ho yaar?",
+    "checks": {
+      "original": {
+        "example_match": true,
+        "numbers_preserved": null,
+        "symbols_preserved": true,
+        "handles_preserved": null,
+        "unchanged": false
+      },
+      "V7": {
+        "example_match": true,
+        "numbers_preserved": null,
+        "symbols_preserved": true,
+        "handles_preserved": null,
+        "unchanged": false
+      }
+    }
+  },
+  {
+    "pair": 15,
+    "direction": "i2r",
+    "topic": "Short texting",
+    "variant": "chat",
+    "source": "तुम क्या कर रहे हो yr?",
+    "examples": [
+      "tum kya kar rahe ho yaar?",
+      "tum kya kar rahe ho yr?"
+    ],
+    "review": "Check whether yr is preserved or expanded to yaar.",
+    "original": "Tum kya kar rahe ho yr?",
+    "V7": "tum kya kar rahe ho yr?",
+    "checks": {
+      "original": {
+        "example_match": true,
+        "numbers_preserved": null,
+        "symbols_preserved": true,
+        "handles_preserved": null,
+        "unchanged": false
+      },
+      "V7": {
+        "example_match": true,
+        "numbers_preserved": null,
+        "symbols_preserved": true,
+        "handles_preserved": null,
+        "unchanged": false
+      }
+    }
+  }
+]
