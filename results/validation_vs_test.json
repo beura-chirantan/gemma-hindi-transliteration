@@ -1,0 +1,50 @@
+{
+  "r2i": {
+    "validation_five_fold_words": {
+      "accuracy": 43.323,
+      "word_cer": 19.215
+    },
+    "validation_frozen": {
+      "accuracy": 43.393,
+      "word_cer": 19.159,
+      "wer": 27.510085,
+      "sentence_cer": 17.447229
+    },
+    "test": {
+      "accuracy": 43.40387212967132,
+      "word_cer": 19.584541790192397,
+      "wer": 29.601372605090077,
+      "sentence_cer": 18.920649202339344
+    },
+    "test_minus_frozen_validation_pp": {
+      "accuracy": 0.011,
+      "word_cer": 0.426,
+      "wer": 2.091,
+      "sentence_cer": 1.473
+    }
+  },
+  "i2r": {
+    "validation_five_fold_words": {
+      "accuracy": 68.96,
+      "word_cer": 7.2
+    },
+    "validation_frozen": {
+      "accuracy": 69.16,
+      "word_cer": 7.147,
+      "wer": 35.162989,
+      "sentence_cer": 13.852184
+    },
+    "test": {
+      "accuracy": 69.76,
+      "word_cer": 7.362555222555223,
+      "wer": 36.64085465588434,
+      "sentence_cer": 15.078186014010653
+    },
+    "test_minus_frozen_validation_pp": {
+      "accuracy": 0.6,
+      "word_cer": 0.216,
+      "wer": 1.478,
+      "sentence_cer": 1.226
+    }
+  }
+}

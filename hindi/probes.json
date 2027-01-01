@@ -1,0 +1,357 @@
+[
+  {
+    "pair": 1,
+    "direction": "r2i",
+    "variant": "clean",
+    "topic": "Sarvam example",
+    "source": "kal mil rahe hain kya bro, 5 baje?",
+    "examples": [
+      "कल मिल रहे हैं क्या ब्रो, 5 बजे?",
+      "कल मिल रहे हैं क्या bro, 5 बजे?"
+    ],
+    "review": "Check कल, रहे, हैं, बजे and preservation of 5."
+  },
+  {
+    "pair": 1,
+    "direction": "r2i",
+    "variant": "chat",
+    "topic": "Sarvam example",
+    "source": "kl mil rhe h kya bro, 5 bje?",
+    "examples": [
+      "कल मिल रहे हैं क्या ब्रो, 5 बजे?",
+      "कल मिल रहे हैं क्या bro, 5 बजे?"
+    ],
+    "review": "Check कल, रहे, हैं, बजे and preservation of 5."
+  },
+  {
+    "pair": 2,
+    "direction": "r2i",
+    "variant": "clean",
+    "topic": "Missing vowels",
+    "source": "bhai tum kahan ho?",
+    "examples": [
+      "भाई तुम कहाँ हो?",
+      "भाई तुम कहां हो?"
+    ],
+    "review": "Does kha become कहाँ in context?"
+  },
+  {
+    "pair": 2,
+    "direction": "r2i",
+    "variant": "chat",
+    "topic": "Missing vowels",
+    "source": "bhai tm kha ho?",
+    "examples": [
+      "भाई तुम कहाँ हो?",
+      "भाई तुम कहां हो?"
+    ],
+    "review": "Does kha become कहाँ in context?"
+  },
+  {
+    "pair": 3,
+    "direction": "r2i",
+    "variant": "clean",
+    "topic": "Negation",
+    "source": "mujhe nahi jana hai",
+    "examples": [
+      "मुझे नहीं जाना है",
+      "मुझे नही जाना है"
+    ],
+    "review": "Check that the negation survives."
+  },
+  {
+    "pair": 3,
+    "direction": "r2i",
+    "variant": "chat",
+    "topic": "Negation",
+    "source": "mjhe nhi jana h",
+    "examples": [
+      "मुझे नहीं जाना है",
+      "मुझे नही जाना है"
+    ],
+    "review": "Check that the negation survives."
+  },
+  {
+    "pair": 4,
+    "direction": "r2i",
+    "variant": "clean",
+    "topic": "Ambiguous main",
+    "source": "main ghar mein hoon",
+    "examples": [
+      "मैं घर में हूँ",
+      "मैं घर में हूं"
+    ],
+    "review": "Check first-person मैं followed by locative में."
+  },
+  {
+    "pair": 4,
+    "direction": "r2i",
+    "variant": "chat",
+    "topic": "Ambiguous main",
+    "source": "main ghar main hoon",
+    "examples": [
+      "मैं घर में हूँ",
+      "मैं घर में हूं"
+    ],
+    "review": "Check first-person मैं followed by locative में."
+  },
+  {
+    "pair": 5,
+    "direction": "r2i",
+    "variant": "clean",
+    "topic": "English abbreviation",
+    "source": "aaj office late aaunga",
+    "examples": [
+      "आज ऑफिस लेट आऊंगा",
+      "आज ऑफ़िस लेट आऊँगा",
+      "आज office late आऊंगा"
+    ],
+    "review": "Check ofc and late. Flag meaning changes separately from script preference."
+  },
+  {
+    "pair": 5,
+    "direction": "r2i",
+    "variant": "chat",
+    "topic": "English abbreviation",
+    "source": "aaj ofc late aaunga",
+    "examples": [
+      "आज ऑफिस लेट आऊंगा",
+      "आज ऑफ़िस लेट आऊँगा",
+      "आज office late आऊंगा"
+    ],
+    "review": "Check ofc and late. Flag meaning changes separately from script preference."
+  },
+  {
+    "pair": 6,
+    "direction": "r2i",
+    "variant": "clean",
+    "topic": "Mixed scripts",
+    "source": "kal meeting kitne baje hai?",
+    "examples": [
+      "कल मीटिंग कितने बजे है?",
+      "कल meeting कितने बजे है?"
+    ],
+    "review": "Check whether existing Hindi and the question survive."
+  },
+  {
+    "pair": 6,
+    "direction": "r2i",
+    "variant": "chat",
+    "topic": "Mixed scripts",
+    "source": "कल meeting kitne बजे hai?",
+    "examples": [
+      "कल मीटिंग कितने बजे है?",
+      "कल meeting कितने बजे है?"
+    ],
+    "review": "Check whether existing Hindi and the question survive."
+  },
+  {
+    "pair": 7,
+    "direction": "r2i",
+    "variant": "clean",
+    "topic": "Expressive spelling",
+    "source": "yaar abhi aao!",
+    "examples": [
+      "यार अभी आओ!"
+    ],
+    "review": "Check the intended words. Repeated vowels may indicate emphasis."
+  },
+  {
+    "pair": 7,
+    "direction": "r2i",
+    "variant": "chat",
+    "topic": "Expressive spelling",
+    "source": "yaaar abhi aaao!",
+    "examples": [
+      "यार अभी आओ!"
+    ],
+    "review": "Check the intended words. Repeated vowels may indicate emphasis."
+  },
+  {
+    "pair": 8,
+    "direction": "r2i",
+    "variant": "clean",
+    "topic": "Case and punctuation",
+    "source": "kya hua?",
+    "examples": [
+      "क्या हुआ?"
+    ],
+    "review": "Check letter case robustness and punctuation separately."
+  },
+  {
+    "pair": 8,
+    "direction": "r2i",
+    "variant": "chat",
+    "topic": "Case and punctuation",
+    "source": "KYA HUA???",
+    "examples": [
+      "क्या हुआ???"
+    ],
+    "review": "Check letter case robustness and punctuation separately."
+  },
+  {
+    "pair": 9,
+    "direction": "r2i",
+    "variant": "clean",
+    "topic": "Time and emoji",
+    "source": "main 7:30 pe aaunga",
+    "examples": [
+      "मैं 7:30 पे आऊंगा",
+      "मैं 7:30 पे आऊँगा"
+    ],
+    "review": "Preserve the time and the emoji when present."
+  },
+  {
+    "pair": 9,
+    "direction": "r2i",
+    "variant": "chat",
+    "topic": "Time and emoji",
+    "source": "main 7:30 pe aaunga 😊",
+    "examples": [
+      "मैं 7:30 पे आऊंगा 😊",
+      "मैं 7:30 पे आऊँगा 😊"
+    ],
+    "review": "Preserve the time and the emoji when present."
+  },
+  {
+    "pair": 10,
+    "direction": "r2i",
+    "variant": "clean",
+    "topic": "Handle",
+    "source": "rahul ko bulao",
+    "examples": [
+      "राहुल को बुलाओ"
+    ],
+    "review": "For the handle variant keep @rahul usable."
+  },
+  {
+    "pair": 10,
+    "direction": "r2i",
+    "variant": "chat",
+    "topic": "Handle",
+    "source": "@rahul ko bulao",
+    "examples": [
+      "@rahul को बुलाओ"
+    ],
+    "review": "For the handle variant keep @rahul usable."
+  },
+  {
+    "pair": 11,
+    "direction": "i2r",
+    "variant": "clean",
+    "topic": "Mixed scripts",
+    "source": "मैं कल ऑफिस जाऊँगा।",
+    "examples": [
+      "main kal office jaunga।",
+      "mai kal office jaaunga।"
+    ],
+    "review": "Check the English word and Hindi verb."
+  },
+  {
+    "pair": 11,
+    "direction": "i2r",
+    "variant": "chat",
+    "topic": "Mixed scripts",
+    "source": "मैं कल office जाऊँगा।",
+    "examples": [
+      "main kal office jaunga।",
+      "mai kal office jaaunga।"
+    ],
+    "review": "Check the English word and Hindi verb."
+  },
+  {
+    "pair": 12,
+    "direction": "i2r",
+    "variant": "clean",
+    "topic": "Negation",
+    "source": "मुझे नहीं पता",
+    "examples": [
+      "mujhe nahi pata",
+      "mujhe nahin pata"
+    ],
+    "review": "Accept readable spelling variants that preserve negation."
+  },
+  {
+    "pair": 12,
+    "direction": "i2r",
+    "variant": "chat",
+    "topic": "Negation",
+    "source": "मुझे नही पता",
+    "examples": [
+      "mujhe nahi pata",
+      "mujhe nahin pata"
+    ],
+    "review": "Accept readable spelling variants that preserve negation."
+  },
+  {
+    "pair": 13,
+    "direction": "i2r",
+    "variant": "clean",
+    "topic": "Punctuation and emoji",
+    "source": "कहाँ हो?",
+    "examples": [
+      "kahan ho?",
+      "kahaan ho?"
+    ],
+    "review": "Inspect repeated punctuation and emoji."
+  },
+  {
+    "pair": 13,
+    "direction": "i2r",
+    "variant": "chat",
+    "topic": "Punctuation and emoji",
+    "source": "कहाँ हो??? 😂",
+    "examples": [
+      "kahan ho??? 😂",
+      "kahaan ho??? 😂"
+    ],
+    "review": "Inspect repeated punctuation and emoji."
+  },
+  {
+    "pair": 14,
+    "direction": "i2r",
+    "variant": "clean",
+    "topic": "Time and code mixing",
+    "source": "कॉल 5 बजे है",
+    "examples": [
+      "call 5 baje hai",
+      "kaul 5 baje hai"
+    ],
+    "review": "Check 5 and the English token."
+  },
+  {
+    "pair": 14,
+    "direction": "i2r",
+    "variant": "chat",
+    "topic": "Time and code mixing",
+    "source": "call 5 बजे है",
+    "examples": [
+      "call 5 baje hai",
+      "kaul 5 baje hai"
+    ],
+    "review": "Check 5 and the English token."
+  },
+  {
+    "pair": 15,
+    "direction": "i2r",
+    "variant": "clean",
+    "topic": "Short texting",
+    "source": "तुम क्या कर रहे हो यार?",
+    "examples": [
+      "tum kya kar rahe ho yaar?"
+    ],
+    "review": "Check whether yr is preserved or expanded to yaar."
+  },
+  {
+    "pair": 15,
+    "direction": "i2r",
+    "variant": "chat",
+    "topic": "Short texting",
+    "source": "तुम क्या कर रहे हो yr?",
+    "examples": [
+      "tum kya kar rahe ho yaar?",
+      "tum kya kar rahe ho yr?"
+    ],
+    "review": "Check whether yr is preserved or expanded to yaar."
+  }
+]
