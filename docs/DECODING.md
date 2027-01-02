@@ -29,3 +29,7 @@ python -m hindi.ablation top5.zip v7_validation.zip
 ```
 
 The script checks the candidate index and full decoder counts. Each CSV row reports how often the full decoder corrected an error or lost a correct prediction relative to that row.
+
+## Additional spelling feature
+
+The [optional spelling score](BENCHMARKS.md#optional-word-spelling-experiment) adds direction-specific evidence to the full decoder above. It reuses existing candidates and likelihoods. See the [inference example](INFERENCE.md#optional-spelling-score-for-words).

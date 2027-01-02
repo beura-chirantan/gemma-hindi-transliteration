@@ -25,6 +25,22 @@ Word accuracy accepts any listed reference. Scoring normalizes Unicode to NFC, i
 
 ![Original and fine-tuned test results by direction](results/test.svg)
 
+## Hindi validation results
+
+The adapter stays fixed. Each row compares decoding settings on the same inputs. These experiments are separate from the official test comparison.
+
+| Method | Roman → Hindi | Hindi → Roman |
+|---|---:|---:|
+| Word accuracy · first beam → default ranking | 36.38% → 43.39% | 64.16% → 69.16% |
+| Word accuracy · default → optional spelling score | 43.39% → 43.51% | 69.16% → 70.12% |
+| Word CER · default → optional spelling score | 19.16% → 19.09% | 7.15% → 6.84% |
+| Sentence WER · greedy → three beams | 28.45% → 26.94% | 33.83% → 33.55% |
+| Sentence CER · greedy → three beams | 18.10% → 17.05% | 13.29% → 12.64% |
+
+The spelling score uses letter pairs such as *gh* for घ. Across 4,321 Roman and 2,500 Devanagari words, it added 5 and 24 correct answers respectively. The sentence comparison used 500 pairs. These settings were explored on validation data and remain optional.
+
+A separate speed experiment skipped additional vowel signs for Roman words. Median T4 latency fell from 504 to 428 ms with unchanged validation accuracy. The spelling experiment kept vowel-sign expansion enabled.
+
 [Validation accuracy, error analysis and inference speed](docs/BENCHMARKS.md)
 
 ## Repository guide
