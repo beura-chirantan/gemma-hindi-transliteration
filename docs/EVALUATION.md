@@ -48,3 +48,7 @@ python -m hindi.chats weights/selected runs/chats.json
 ```
 
 For words, original Gemma uses greedy decoding. Fine-tuned Gemma uses five-beam search and reranking. The word scores therefore reflect both fine-tuning and decoding changes. Both systems use greedy sentence generation. The chat command runs the same model with its adapter enabled and disabled. [Recorded chat outputs](../results/predictions.json) · [Development and test metrics](../results/validation_vs_test.json)
+
+## Interpreting the optional results
+
+The [spelling replay](BENCHMARKS.md#optional-word-spelling-experiment) uses saved validation candidates. The [sentence experiment](INFERENCE.md#sentence-decoding-experiment) uses the held-out development pairs. Both leave the official test predictions unchanged. The five folds measure coefficient stability on previously explored data.

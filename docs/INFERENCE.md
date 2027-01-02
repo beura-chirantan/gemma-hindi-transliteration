@@ -10,12 +10,15 @@
 flowchart TD
     A["Direction and text"] --> B["Gemma with the shared adapter"]
     B --> C{"Input level"}
-    C -->|Sentence| D["Generate the full sentence greedily"]
+    C -->|Sentence| D["Greedy generation by default or optional three beams"]
     C -->|Word| E["Generate five beams and remove duplicates"]
     E -->|Roman to Hindi| F["Add vowel-sign variants"]
     E -->|Hindi to Roman| G
     F --> G["Rank by sound, spelling and Gemma probability"]
-    G --> H["Return one spelling"]
+    G --> I{"Optional spelling score?"}
+    I -->|Yes| J["Add direction-specific spelling evidence"]
+    I -->|No| H["Return the highest-scoring spelling"]
+    J --> H
 ```
 
 ## Required files
@@ -104,3 +107,13 @@ The largest change was a 1.512 percentage point reduction in Roman → Hindi WER
 ```bash
 python -m hindi.inference "main ghar mein hoon" --direction r2i --level sentence --sentence-beams 3 --adapter chiruuuu/gemma-3-1b-hindi-transliteration
 ```
+
+## Optional spelling score for words
+
+Use the repository version containing the spelling experiment. Keep vowel-sign expansion enabled for the [validation comparison](BENCHMARKS.md#optional-word-spelling-experiment).
+
+```bash
+python -m hindi.inference "घर" --direction i2r --level word --spelling --adapter chiruuuu/gemma-3-1b-hindi-transliteration
+```
+
+The equivalent Python option is `Transliterator(adapter, spelling=True)`. Omit it to reproduce the published decoder. The hosted Space checkbox controls a separate experiment for Roman inputs.
