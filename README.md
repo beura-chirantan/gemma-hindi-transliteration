@@ -2,9 +2,11 @@
 
 The fine-tuned model converts Romanized Hindi to Devanagari and back. Both directions share one adapter trained with low-rank adaptation (LoRA). The prompt specifies the source script, target script and input level.
 
-**[Open the interactive demo in Colab](https://colab.research.google.com/github/beura-chirantan/gemma-hindi-transliteration/blob/submission-ready/notebooks/04_demo.ipynb)** · [Hugging Face model](https://huggingface.co/chiruuuu/gemma-3-1b-hindi-transliteration)
+**[Try the Hugging Face Space](https://huggingface.co/spaces/chiruuuu/gemma-hindi-transliteration)** · [Colab fallback](https://colab.research.google.com/github/beura-chirantan/gemma-hindi-transliteration/blob/submission-ready/notebooks/04_demo.ipynb) · [Hugging Face model](https://huggingface.co/chiruuuu/gemma-3-1b-hindi-transliteration)
 
-Choose a T4 GPU and run all cells with a Hugging Face read token authorized for Gemma. The notebook downloads the adapter automatically.
+In the Space, try `main ghar mein hoon` in Roman → Hindi sentence mode. Leave the experimental checkbox off to use the reported test settings.
+
+If ZeroGPU quota is unavailable, open Colab, select a T4 GPU and run all cells with a Hugging Face read token authorized for Gemma. The notebook downloads the adapter automatically.
 
 [Preprocessing](docs/PREPROCESSING.md) · [Training](docs/TRAINING.md) · [Inference](docs/INFERENCE.md) · [Evaluation](docs/EVALUATION.md) · [Model card](docs/MODEL_CARD.md) · [Demo](notebooks/04_demo.ipynb)
 
