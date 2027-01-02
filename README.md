@@ -127,7 +127,7 @@ Shortened chat spellings omit cues present in clean Dakshina text. A follow-up e
 
 ## Reproducibility and AI assistance
 
-[Training defaults](hindi/training/config.py) · [Archive replay requirements](docs/DECODING.md#verify-an-archived-run) · [CPU checks](.github/workflows/checks.yml)
+[Training defaults](hindi/training/config.py) · [Archive replay requirements](docs/DECODING.md#verify-an-archived-run) · [CPU tests](tests/)
 
 The packaged training stages have not been rerun end to end from scratch. The [evaluation notes](docs/EVALUATION.md#two-greedy-validation-runs) distinguish the two greedy sentence validation runs.
 
