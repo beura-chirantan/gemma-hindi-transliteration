@@ -16,14 +16,14 @@ def extract(archive, destination):
         blobs = {name: z.read("selected/" + name) for name in DIGESTS}
     for name, blob in blobs.items():
         if hashlib.sha256(blob).hexdigest() != DIGESTS[name]:
-            raise ValueError(f"Unexpected V7 release file: {name}")
+            raise ValueError(f"Unexpected adapter release file: {name}")
         path = destination / name
         if path.exists() and path.read_bytes() != blob:
             raise FileExistsError(path)
     destination.mkdir(exist_ok=True, parents=True)
     for name, blob in blobs.items():
         (destination / name).write_bytes(blob)
-    print("Verified V7 adapter at", destination)
+    print("Verified fine-tuned adapter at", destination)
 
 
 if __name__ == "__main__":

@@ -33,3 +33,25 @@ The script checks the candidate index and full decoder counts. Each CSV row repo
 ## Additional spelling feature
 
 The [optional spelling score](BENCHMARKS.md#optional-word-spelling-experiment) adds direction-specific evidence to the full decoder above. It reuses existing candidates and likelihoods. See the [inference example](INFERENCE.md#optional-spelling-score-for-words).
+
+## Verify an archived run
+
+Run from the repository root with Python 3.10 or later. The replay reads ZIP members directly. The original run archives are separate from the model weights and are not bundled with this repository.
+
+| Argument | Required members at the archive root |
+|---|---|
+| BEAMS | `candidates.json` with sources, references and ordered development beams |
+| VALIDATION | `v7_scores.json` with the matching candidate index digest and likelihoods |
+| ORIGINAL | `original_predictions.json` and `comparison.json` |
+| FINAL | `predictions.json` with matching test sources and references |
+
+```bash
+python -m hindi.verify "$BEAMS" "$VALIDATION" "$ORIGINAL" "$FINAL"
+python -m hindi.ablation "$BEAMS" "$VALIDATION" > replay.csv
+diff -u results/word_ablation.csv replay.csv
+python -m hindi.spelling_audit "$BEAMS" "$VALIDATION"
+```
+
+Set each variable to its archive path. A successful verification checks 1,875 and 1,729 correct development words, validates row alignment and rescores both test runs. The CSV comparison should print nothing. The spelling audit uses development data only. Historical filenames are part of the archive format.
+
+Without these archives, use the [evaluation instructions](EVALUATION.md) to generate fresh predictions, or run `python -m unittest discover -v` to check the code without GPU access. Fresh evaluation does not reconstruct historical beam caches.

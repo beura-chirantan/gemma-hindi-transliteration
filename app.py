@@ -8,7 +8,9 @@ from hindi.inference import Transliterator
 def main():
     import gradio as gr
 
-    engine = Transliterator(os.getenv("GEMMA_ADAPTER") or os.getenv("V7_ADAPTER", "weights/selected"))
+    engine = Transliterator(
+        os.getenv("GEMMA_ADAPTER") or os.getenv("V7_ADAPTER", "weights/selected")
+    )
 
     def transliterate(text, direction, level):
         if not text.strip() or len(text) > 500:

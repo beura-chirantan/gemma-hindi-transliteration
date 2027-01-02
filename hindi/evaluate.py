@@ -30,7 +30,7 @@ def predict_dataset(engine, dataset):
     replies = {}
     for (direction, level), rows in dataset.items():
         sources = sorted({src for src, _ in rows}, key=lambda s: (len(s), s))
-        size = 2 if level == "word" and engine.use_v7 else 8
+        size = 2 if level == "word" and engine.use_word_reranking else 8
         for i in range(0, len(sources), size):
             batch = sources[i : i + size]
             predictions = engine.predict_batch(direction, level, batch)

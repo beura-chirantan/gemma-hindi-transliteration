@@ -3,16 +3,7 @@
 import random
 
 from ..data import DIRECTIONS
-
-OPTIONS = dict(
-    batch=32,
-    micro=8,
-    padded_limit=512,
-    check_every=500,
-    validation_words=200,
-    validation_sentences=30,
-    seed=137,
-)
+from .config import OPTIONS, RECOVERY_SHARES
 
 
 def schedule(pool, sentences, seed):
@@ -60,7 +51,7 @@ def window(rows, start, end, mode, weak, share, seed):
         pools[row[:2]].append(row)
     for candidates in pools.values():
         rng.shuffle(candidates)
-    rates = [0.9, 0.1, 0.5] if mode == "recovery" else [share]
+    rates = RECOVERY_SHARES if mode == "recovery" else [share]
     other = DIRECTIONS[1 - DIRECTIONS.index(weak)]
     result = []
     for i, rate in enumerate(rates):

@@ -4,7 +4,9 @@ from ..evaluate import predict_dataset
 from ..inference import Transliterator
 from ..model import encode_answer, load_model
 from ..prompts import CONFIG, prompt
-from .batches import OPTIONS, batches
+from . import config
+from .batches import batches
+from .config import OPTIONS
 
 ATTENTION = ["q_proj", "k_proj", "v_proj", "o_proj"]
 MLP = ["gate_proj", "up_proj", "down_proj"]
@@ -22,16 +24,20 @@ def create_engine(parent=None, expand=False):
     from safetensors.torch import load_file
     from transformers import set_seed
 
-    set_seed(42 if parent is None else 138)
+    set_seed(config.INITIAL_SEED if parent is None else config.CONTINUATION_SEED)
     if parent and not expand:
         tokenizer, model = load_model(parent, trainable=True)
     else:
         tokenizer, base = load_model()
         layers = ATTENTION + MLP if expand else ATTENTION
-        config = LoraConfig(
-            task_type="CAUSAL_LM", r=16, lora_alpha=32, lora_dropout=0.05, target_modules=layers
+        adapter_config = LoraConfig(
+            task_type="CAUSAL_LM",
+            r=config.LORA_RANK,
+            lora_alpha=config.LORA_ALPHA,
+            lora_dropout=config.LORA_DROPOUT,
+            target_modules=layers,
         )
-        model = get_peft_model(base, config)
+        model = get_peft_model(base, adapter_config)
         if expand:
             previous = load_file(str(parent / "adapter_model.safetensors"))
             weights = get_peft_model_state_dict(model, save_embedding_layers=False)
@@ -56,13 +62,13 @@ class TrainingEngine(Transliterator):
 
     def __init__(self, tokenizer, model, parameters):
         self.tokenizer, self.model, self.parameters = tokenizer, model, parameters
-        self.use_v7 = False
+        self.use_word_reranking = False
         self.reset_optimizer()
 
     def reset_optimizer(self):
         import torch
 
-        self.optimizer = torch.optim.AdamW(self.parameters, lr=5e-5)
+        self.optimizer = torch.optim.AdamW(self.parameters, lr=config.CONTINUATION_LR)
         self.scaler = torch.amp.GradScaler("cuda", init_scale=1024)
 
     def encode(self, row):

@@ -8,7 +8,7 @@ from .ranking import SPELLING_WEIGHT, expand_beams, rank_word
 
 
 class Transliterator:
-    """Load once. Passing an adapter enables the frozen V7 word decoder."""
+    """Load once. Passing an adapter enables the word reranker."""
 
     sentence_beams = 1
     expand_matras = True
@@ -21,7 +21,16 @@ class Transliterator:
             raise ValueError("Sentence beam width must be 1 or 3")
         self.sentence_beams = sentence_beams
         self.tokenizer, self.model = load_model(adapter)
-        self.use_v7 = bool(adapter)
+        self.use_word_reranking = bool(adapter)
+
+    # Earlier Space builds set this attribute directly in their custom loader.
+    @property
+    def use_v7(self) -> bool:
+        return self.use_word_reranking
+
+    @use_v7.setter
+    def use_v7(self, enabled: bool) -> None:
+        self.use_word_reranking = enabled
 
     def predict_batch(self, direction: str, level: str, sources: list[str]) -> list[str]:
         """Generate a batch of one direction and one input level."""
@@ -31,7 +40,7 @@ class Transliterator:
         if level == "sentence" and self.sentence_beams == 3:
             # Generation groups each input's candidates in descending beam score order.
             return generate(self.tokenizer, self.model, texts, beams=3)[::3]
-        if not self.use_v7 or level == "sentence":
+        if not self.use_word_reranking or level == "sentence":
             return generate(self.tokenizer, self.model, texts)
         width = 5
         beams = generate(self.tokenizer, self.model, texts, width)
@@ -71,7 +80,7 @@ def main():
     parser.add_argument("--direction", choices=["r2i", "i2r"], required=True)
     parser.add_argument("--level", choices=["word", "sentence"], required=True)
     parser.add_argument(
-        "--adapter", help="V7 adapter directory or HF ID. Omit for original Gemma."
+        "--adapter", help="Fine-tuned adapter directory or HF ID. Omit for original Gemma."
     )
     parser.add_argument("--sentence-beams", type=int, choices=[1, 3], default=1)
     parser.add_argument("--no-matra-expansion", action="store_true")

@@ -127,6 +127,10 @@ Shortened chat spellings omit cues present in clean Dakshina text. A follow-up e
 
 ## Reproducibility and AI assistance
 
+[Training defaults](hindi/training/config.py) · [Archive replay requirements](docs/DECODING.md#verify-an-archived-run) · [CPU checks](.github/workflows/checks.yml)
+
+The packaged training stages have not been rerun end to end from scratch. The [evaluation notes](docs/EVALUATION.md#two-greedy-validation-runs) distinguish the two greedy sentence validation runs.
+
 The results come from Kaggle and Colab runs. Offline rescoring verified all 16 test metrics. The packaged code has passed CPU tests. On a fresh Colab Tesla T4 runtime, the packaged adapter and inference code generated five outputs in the expected scripts across both directions and input levels. This check verified execution. The test metrics above measure accuracy. Run `python -m unittest discover -v` from the project root.
 
 ChatGPT and Codex assisted with data preparation, training and checkpoint code, decoding, evaluation, notebooks, tests, the demo, research summaries and documentation. They also drafted the informal chat examples and review. The chat examples were excluded from training.
