@@ -13,3 +13,10 @@ dakshina_dataset_v1.0/
 *.egg-info/
 build/
 dist/
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+.netrc
+.secrets/
