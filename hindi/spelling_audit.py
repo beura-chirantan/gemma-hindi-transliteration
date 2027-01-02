@@ -2,10 +2,11 @@
 
 import argparse
 import hashlib
-from .verify import development_inputs
+
 from .data import norm
 from .metrics import distance
-from .ranking import rank_word, SPELLING_WEIGHT
+from .ranking import SPELLING_WEIGHT, rank_word
+from .verify import development_inputs
 
 GRID = (0, 0.25, 0.5, 1, 1.5, 2, 3)
 

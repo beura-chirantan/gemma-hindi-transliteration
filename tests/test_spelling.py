@@ -1,4 +1,5 @@
 import unittest
+
 from hindi.phonetics import spelling_feature
 from hindi.ranking import rank_word
 

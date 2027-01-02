@@ -29,16 +29,21 @@ def checks(row, model):
     )
 
 
-def run(adapter):
+def tuned_prediction(row: dict) -> str:
+    """Read both current and archived chat reports."""
+    return row["fine_tuned"] if "fine_tuned" in row else row["V7"]
+
+
+def run(adapter: str) -> list[dict]:
     rows = json.loads(Path(__file__).with_name("probes.json").read_text())
     engine = Transliterator(adapter)
     for row in rows:
         args = (row["source"], row["direction"], "sentence")
-        row["V7"] = engine.predict(*args)
+        row["fine_tuned"] = engine.predict(*args)
         with engine.model.disable_adapter():
             row["original"] = engine.predict(*args)
-        row["checks"] = {m: checks(row, m) for m in ("original", "V7")}
-        print(row["source"], "→", row["V7"])
+        row["checks"] = {m: checks(row, m) for m in ("original", "fine_tuned")}
+        print(row["source"], "→", row["fine_tuned"])
     return rows
 
 

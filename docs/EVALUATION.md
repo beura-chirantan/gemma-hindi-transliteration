@@ -52,3 +52,7 @@ For words, original Gemma uses greedy decoding. Fine-tuned Gemma uses five-beam 
 ## Interpreting the optional results
 
 The [spelling replay](BENCHMARKS.md#optional-word-spelling-experiment) uses saved validation candidates. The [sentence experiment](INFERENCE.md#sentence-decoding-experiment) uses the held-out development pairs. Both leave the official test predictions unchanged. The five folds measure coefficient stability on previously explored data.
+
+### Two greedy validation runs
+
+The [checkpoint report](../results/validation_vs_test.json) records sentence WER of 27.51% for Roman → Hindi and 35.16% for Hindi → Roman. The [separate beam comparison](../results/sentence_validation.json) records greedy WER of 28.45% and 33.83%. The available records do not establish the cause of the difference. Use only the paired greedy and three-beam scores from the latter run when measuring the decoding change. The official test table uses the frozen checkpoint predictions.

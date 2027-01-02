@@ -9,6 +9,7 @@ from pathlib import Path
 from .data import prepare
 from .metrics import Score
 from .prompts import CONFIG
+from .training.config import WARMUP_STEPS
 from .training.engine import create_engine
 from .training.stages import acceptable, adaptive, coverage, warmup
 
@@ -30,7 +31,8 @@ def stage_folder(root, stage):
     return folder
 
 
-def run(stage, data, root):
+def run(stage: str, data: Path, root: Path) -> None:
+    """Run a single stage and persist the selected adapter and validation report."""
     stage = stage_name(stage)
     folder = stage_folder(root, stage)
     if folder.exists():
@@ -45,7 +47,7 @@ def run(stage, data, root):
     engine = create_engine(parent, expand=stage == "expand_lora")
     if stage == "joint":
         warmup(engine, pool, sentences)
-        details = dict(best_step=256)
+        details = dict(best_step=WARMUP_STEPS)
     elif stage == "coverage":
         details = coverage(engine, pool, sentences, valid)
     else:

@@ -29,6 +29,10 @@ hi/romanized/hi.romanized.rejoined.{dev,test}.{native,roman}.txt
 
 The joint warm-up uses a 1,024-token budget per update. Each Hindi word has equal sampling mass during joint warm-up. Roman spellings contribute proportionally to their annotation counts within a Hindi word. The reverse direction targets the most frequent spelling, breaking ties lexically. The full coverage schedule enumerates normalized word pairs in Roman → Hindi and one selected target per Hindi word in Hindi → Roman. It adds both directions of each training sentence. This creates 78,204 examples before directional resampling.
 
+## Training configuration
+
+[Training defaults](../hindi/training/config.py) collects the seeds, LoRA settings, batch limits, learning rates and validation thresholds. [Stage orchestration](../hindi/training/stages.py) creates the training windows and tracks the selected adapter. [Sampling policy](../hindi/training/policy.py) chooses the next data mix. Changing these defaults creates a new experiment.
+
 ## Run the stages
 
 | Stage | What happens | Recorded checkpoint |
