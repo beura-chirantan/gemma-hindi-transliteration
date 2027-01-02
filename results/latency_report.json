@@ -1,0 +1,1158 @@
+{
+  "gpu": "Tesla T4",
+  "batch": 1,
+  "rows": [
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "published",
+      "text": "namaste",
+      "output": "नमस्ते",
+      "ms": 467.09924599963415,
+      "peak_MiB": 2091.55615234375
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "no_expansion",
+      "text": "namaste",
+      "output": "नमस्ते",
+      "ms": 351.9118080002954,
+      "peak_MiB": 2011.55419921875
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "no_expansion",
+      "text": "ghar",
+      "output": "घर",
+      "ms": 357.9068119997828,
+      "peak_MiB": 2021.55419921875
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "published",
+      "text": "ghar",
+      "output": "घर",
+      "ms": 448.70510599957925,
+      "peak_MiB": 2051.55615234375
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "published",
+      "text": "nahin",
+      "output": "नहीं",
+      "ms": 439.6582290000879,
+      "peak_MiB": 2059.30615234375
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "no_expansion",
+      "text": "nahin",
+      "output": "नहीं",
+      "ms": 436.8635749997338,
+      "peak_MiB": 2021.55419921875
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "no_expansion",
+      "text": "kitab",
+      "output": "किताब",
+      "ms": 433.56359700010216,
+      "peak_MiB": 2034.05517578125
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "published",
+      "text": "kitab",
+      "output": "किताब",
+      "ms": 649.9861180000153,
+      "peak_MiB": 2071.55615234375
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "published",
+      "text": "paani",
+      "output": "पानी",
+      "ms": 454.1053559996726,
+      "peak_MiB": 2051.55615234375
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "no_expansion",
+      "text": "paani",
+      "output": "पानी",
+      "ms": 348.30453699942154,
+      "peak_MiB": 2021.55419921875
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "no_expansion",
+      "text": "vidyalaya",
+      "output": "विद्यालय",
+      "ms": 523.6964109999462,
+      "peak_MiB": 2046.55517578125
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "published",
+      "text": "vidyalaya",
+      "output": "विद्यालय",
+      "ms": 784.0910579998308,
+      "peak_MiB": 2111.55712890625
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "published",
+      "text": "dost",
+      "output": "दोस्त",
+      "ms": 445.49842800006445,
+      "peak_MiB": 2071.55615234375
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "no_expansion",
+      "text": "dost",
+      "output": "दोस्त",
+      "ms": 359.4380669992461,
+      "peak_MiB": 2021.55419921875
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "no_expansion",
+      "text": "samay",
+      "output": "समय",
+      "ms": 346.0223259999111,
+      "peak_MiB": 2011.55419921875
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "published",
+      "text": "samay",
+      "output": "समय",
+      "ms": 450.7239810000101,
+      "peak_MiB": 2071.55615234375
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "published",
+      "text": "sundar",
+      "output": "सुंदर",
+      "ms": 535.7211019991155,
+      "peak_MiB": 2071.55615234375
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "no_expansion",
+      "text": "sundar",
+      "output": "सुंदर",
+      "ms": 433.021908000228,
+      "peak_MiB": 2034.05517578125
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "no_expansion",
+      "text": "khushi",
+      "output": "खुशी",
+      "ms": 428.4703029998127,
+      "peak_MiB": 2034.05517578125
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "published",
+      "text": "khushi",
+      "output": "खुशी",
+      "ms": 535.797945000013,
+      "peak_MiB": 2091.55615234375
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "published",
+      "text": "safalta",
+      "output": "सफलता",
+      "ms": 609.5894939999198,
+      "peak_MiB": 2091.55615234375
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "no_expansion",
+      "text": "safalta",
+      "output": "सफलता",
+      "ms": 507.38514000022406,
+      "peak_MiB": 2009.05322265625
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "no_expansion",
+      "text": "prashna",
+      "output": "प्रश्ना",
+      "ms": 427.07196999981534,
+      "peak_MiB": 2034.05517578125
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "published",
+      "text": "prashna",
+      "output": "प्रश्ना",
+      "ms": 541.598750999583,
+      "peak_MiB": 2071.55615234375
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "published",
+      "text": "namaste",
+      "output": "नमस्ते",
+      "ms": 446.64655800079345,
+      "peak_MiB": 2091.55615234375
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "no_expansion",
+      "text": "namaste",
+      "output": "नमस्ते",
+      "ms": 348.2666549998612,
+      "peak_MiB": 2011.55419921875
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "no_expansion",
+      "text": "ghar",
+      "output": "घर",
+      "ms": 355.7702359994437,
+      "peak_MiB": 2021.55419921875
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "published",
+      "text": "ghar",
+      "output": "घर",
+      "ms": 450.57040299980144,
+      "peak_MiB": 2051.55615234375
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "published",
+      "text": "nahin",
+      "output": "नहीं",
+      "ms": 439.29848999960086,
+      "peak_MiB": 2059.30615234375
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "no_expansion",
+      "text": "nahin",
+      "output": "नहीं",
+      "ms": 444.5276280002872,
+      "peak_MiB": 2021.55419921875
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "no_expansion",
+      "text": "kitab",
+      "output": "किताब",
+      "ms": 431.73607799963065,
+      "peak_MiB": 2034.05517578125
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "published",
+      "text": "kitab",
+      "output": "किताब",
+      "ms": 633.7964089998422,
+      "peak_MiB": 2071.55615234375
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "published",
+      "text": "paani",
+      "output": "पानी",
+      "ms": 471.55743099938263,
+      "peak_MiB": 2051.55615234375
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "no_expansion",
+      "text": "paani",
+      "output": "पानी",
+      "ms": 350.42384099961055,
+      "peak_MiB": 2021.55419921875
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "no_expansion",
+      "text": "vidyalaya",
+      "output": "विद्यालय",
+      "ms": 503.98382499952277,
+      "peak_MiB": 2046.55517578125
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "published",
+      "text": "vidyalaya",
+      "output": "विद्यालय",
+      "ms": 742.5961720000487,
+      "peak_MiB": 2111.55712890625
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "published",
+      "text": "dost",
+      "output": "दोस्त",
+      "ms": 443.23330499992153,
+      "peak_MiB": 2071.55615234375
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "no_expansion",
+      "text": "dost",
+      "output": "दोस्त",
+      "ms": 354.116134000833,
+      "peak_MiB": 2021.55419921875
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "no_expansion",
+      "text": "samay",
+      "output": "समय",
+      "ms": 352.80731700004253,
+      "peak_MiB": 2011.55419921875
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "published",
+      "text": "samay",
+      "output": "समय",
+      "ms": 448.3288929995979,
+      "peak_MiB": 2071.55615234375
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "published",
+      "text": "sundar",
+      "output": "सुंदर",
+      "ms": 536.0520249996625,
+      "peak_MiB": 2071.55615234375
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "no_expansion",
+      "text": "sundar",
+      "output": "सुंदर",
+      "ms": 429.2405569995026,
+      "peak_MiB": 2034.05517578125
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "no_expansion",
+      "text": "khushi",
+      "output": "खुशी",
+      "ms": 427.8625839997403,
+      "peak_MiB": 2034.05517578125
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "published",
+      "text": "khushi",
+      "output": "खुशी",
+      "ms": 538.9503110000078,
+      "peak_MiB": 2091.55615234375
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "published",
+      "text": "safalta",
+      "output": "सफलता",
+      "ms": 608.656587999576,
+      "peak_MiB": 2091.55615234375
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "no_expansion",
+      "text": "safalta",
+      "output": "सफलता",
+      "ms": 506.56927100044413,
+      "peak_MiB": 2009.05322265625
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "no_expansion",
+      "text": "prashna",
+      "output": "प्रश्ना",
+      "ms": 428.66974499975186,
+      "peak_MiB": 2034.05517578125
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "published",
+      "text": "prashna",
+      "output": "प्रश्ना",
+      "ms": 544.8033239999859,
+      "peak_MiB": 2071.55615234375
+    },
+    {
+      "direction": "i2r",
+      "level": "word",
+      "mode": "published",
+      "text": "नमस्ते",
+      "output": "namaste",
+      "ms": 431.5858770005434,
+      "peak_MiB": 2034.05419921875
+    },
+    {
+      "direction": "i2r",
+      "level": "word",
+      "mode": "published",
+      "text": "घर",
+      "output": "ghar",
+      "ms": 344.7950079998918,
+      "peak_MiB": 2011.55419921875
+    },
+    {
+      "direction": "i2r",
+      "level": "word",
+      "mode": "published",
+      "text": "नहीं",
+      "output": "nahin",
+      "ms": 346.0489829994913,
+      "peak_MiB": 2001.55322265625
+    },
+    {
+      "direction": "i2r",
+      "level": "word",
+      "mode": "published",
+      "text": "किताब",
+      "output": "kitab",
+      "ms": 425.7090049995895,
+      "peak_MiB": 2021.55419921875
+    },
+    {
+      "direction": "i2r",
+      "level": "word",
+      "mode": "published",
+      "text": "पानी",
+      "output": "paani",
+      "ms": 352.7187509998839,
+      "peak_MiB": 2021.55419921875
+    },
+    {
+      "direction": "i2r",
+      "level": "word",
+      "mode": "published",
+      "text": "विद्यालय",
+      "output": "vidyalay",
+      "ms": 464.51495200017234,
+      "peak_MiB": 2034.05419921875
+    },
+    {
+      "direction": "i2r",
+      "level": "word",
+      "mode": "published",
+      "text": "दोस्त",
+      "output": "dost",
+      "ms": 350.1539730004879,
+      "peak_MiB": 2021.55419921875
+    },
+    {
+      "direction": "i2r",
+      "level": "word",
+      "mode": "published",
+      "text": "समय",
+      "output": "samay",
+      "ms": 504.8420140001326,
+      "peak_MiB": 2046.55517578125
+    },
+    {
+      "direction": "i2r",
+      "level": "word",
+      "mode": "published",
+      "text": "सुंदर",
+      "output": "sundar",
+      "ms": 423.97069899925555,
+      "peak_MiB": 2034.05517578125
+    },
+    {
+      "direction": "i2r",
+      "level": "word",
+      "mode": "published",
+      "text": "खुशी",
+      "output": "khushi",
+      "ms": 420.38400000001275,
+      "peak_MiB": 2034.05517578125
+    },
+    {
+      "direction": "i2r",
+      "level": "word",
+      "mode": "published",
+      "text": "सफलता",
+      "output": "safalta",
+      "ms": 424.89858099997946,
+      "peak_MiB": 2034.05517578125
+    },
+    {
+      "direction": "i2r",
+      "level": "word",
+      "mode": "published",
+      "text": "प्रश्न",
+      "output": "prashn",
+      "ms": 425.4395669995574,
+      "peak_MiB": 2034.05419921875
+    },
+    {
+      "direction": "i2r",
+      "level": "word",
+      "mode": "published",
+      "text": "नमस्ते",
+      "output": "namaste",
+      "ms": 432.09672600005433,
+      "peak_MiB": 2034.05419921875
+    },
+    {
+      "direction": "i2r",
+      "level": "word",
+      "mode": "published",
+      "text": "घर",
+      "output": "ghar",
+      "ms": 343.95656200013036,
+      "peak_MiB": 2011.55419921875
+    },
+    {
+      "direction": "i2r",
+      "level": "word",
+      "mode": "published",
+      "text": "नहीं",
+      "output": "nahin",
+      "ms": 338.4660049996455,
+      "peak_MiB": 2001.55322265625
+    },
+    {
+      "direction": "i2r",
+      "level": "word",
+      "mode": "published",
+      "text": "किताब",
+      "output": "kitab",
+      "ms": 424.5688829996652,
+      "peak_MiB": 2021.55419921875
+    },
+    {
+      "direction": "i2r",
+      "level": "word",
+      "mode": "published",
+      "text": "पानी",
+      "output": "paani",
+      "ms": 345.1185189996977,
+      "peak_MiB": 2021.55419921875
+    },
+    {
+      "direction": "i2r",
+      "level": "word",
+      "mode": "published",
+      "text": "विद्यालय",
+      "output": "vidyalay",
+      "ms": 429.5994920003068,
+      "peak_MiB": 2034.05419921875
+    },
+    {
+      "direction": "i2r",
+      "level": "word",
+      "mode": "published",
+      "text": "दोस्त",
+      "output": "dost",
+      "ms": 352.8309889998127,
+      "peak_MiB": 2021.55419921875
+    },
+    {
+      "direction": "i2r",
+      "level": "word",
+      "mode": "published",
+      "text": "समय",
+      "output": "samay",
+      "ms": 502.6272240002072,
+      "peak_MiB": 2046.55517578125
+    },
+    {
+      "direction": "i2r",
+      "level": "word",
+      "mode": "published",
+      "text": "सुंदर",
+      "output": "sundar",
+      "ms": 427.3798220001481,
+      "peak_MiB": 2034.05517578125
+    },
+    {
+      "direction": "i2r",
+      "level": "word",
+      "mode": "published",
+      "text": "खुशी",
+      "output": "khushi",
+      "ms": 424.5734239993908,
+      "peak_MiB": 2034.05517578125
+    },
+    {
+      "direction": "i2r",
+      "level": "word",
+      "mode": "published",
+      "text": "सफलता",
+      "output": "safalta",
+      "ms": 431.2696249999135,
+      "peak_MiB": 2034.05517578125
+    },
+    {
+      "direction": "i2r",
+      "level": "word",
+      "mode": "published",
+      "text": "प्रश्न",
+      "output": "prashn",
+      "ms": 427.70712499986985,
+      "peak_MiB": 2034.05419921875
+    },
+    {
+      "direction": "r2i",
+      "level": "sentence",
+      "mode": "greedy",
+      "text": "main ghar mein hoon",
+      "output": "मैं घर में हूँ।",
+      "ms": 489.1392210001868,
+      "peak_MiB": 1977.33447265625
+    },
+    {
+      "direction": "r2i",
+      "level": "sentence",
+      "mode": "beam3",
+      "text": "main ghar mein hoon",
+      "output": "मैं घर में हूँ।",
+      "ms": 498.8070770004924,
+      "peak_MiB": 1988.86669921875
+    },
+    {
+      "direction": "r2i",
+      "level": "sentence",
+      "mode": "beam3",
+      "text": "aap kaise hain",
+      "output": "आप कैसे हैं।",
+      "ms": 446.72882899976685,
+      "peak_MiB": 1988.5859375
+    },
+    {
+      "direction": "r2i",
+      "level": "sentence",
+      "mode": "greedy",
+      "text": "aap kaise hain",
+      "output": "आप कैसे हैं।",
+      "ms": 402.3952180004926,
+      "peak_MiB": 1977.2666015625
+    },
+    {
+      "direction": "r2i",
+      "level": "sentence",
+      "mode": "greedy",
+      "text": "kal milte hain",
+      "output": "कल मिलते हैं",
+      "ms": 317.47040699974605,
+      "peak_MiB": 1977.33447265625
+    },
+    {
+      "direction": "r2i",
+      "level": "sentence",
+      "mode": "beam3",
+      "text": "kal milte hain",
+      "output": "कल मिलते हैं।",
+      "ms": 408.92884000004415,
+      "peak_MiB": 1988.86669921875
+    },
+    {
+      "direction": "r2i",
+      "level": "sentence",
+      "mode": "beam3",
+      "text": "mujhe paani chahiye",
+      "output": "आपको पानी चाहिए",
+      "ms": 403.57861800021055,
+      "peak_MiB": 1989.1455078125
+    },
+    {
+      "direction": "r2i",
+      "level": "sentence",
+      "mode": "greedy",
+      "text": "mujhe paani chahiye",
+      "output": "आपको पानी चाहिए",
+      "ms": 318.9174170001934,
+      "peak_MiB": 1977.400390625
+    },
+    {
+      "direction": "r2i",
+      "level": "sentence",
+      "mode": "greedy",
+      "text": "aaj mausam achha hai",
+      "output": "आज मौसम अच्छा है।",
+      "ms": 474.79592799936654,
+      "peak_MiB": 1978.5341796875
+    },
+    {
+      "direction": "r2i",
+      "level": "sentence",
+      "mode": "beam3",
+      "text": "aaj mausam achha hai",
+      "output": "आज मौसम अच्छा है।",
+      "ms": 482.82730000028096,
+      "peak_MiB": 1989.705078125
+    },
+    {
+      "direction": "r2i",
+      "level": "sentence",
+      "mode": "beam3",
+      "text": "meri kitab kahan hai",
+      "output": "मेरी किताब कहाँ है।",
+      "ms": 491.60257700077636,
+      "peak_MiB": 1989.1455078125
+    },
+    {
+      "direction": "r2i",
+      "level": "sentence",
+      "mode": "greedy",
+      "text": "meri kitab kahan hai",
+      "output": "मेरी किताब कहाँ है।",
+      "ms": 464.85871100048826,
+      "peak_MiB": 1977.400390625
+    },
+    {
+      "direction": "r2i",
+      "level": "sentence",
+      "mode": "greedy",
+      "text": "main ghar mein hoon",
+      "output": "मैं घर में हूँ।",
+      "ms": 482.87651299961,
+      "peak_MiB": 1977.33447265625
+    },
+    {
+      "direction": "r2i",
+      "level": "sentence",
+      "mode": "beam3",
+      "text": "main ghar mein hoon",
+      "output": "मैं घर में हूँ।",
+      "ms": 487.89188299997477,
+      "peak_MiB": 1988.86669921875
+    },
+    {
+      "direction": "r2i",
+      "level": "sentence",
+      "mode": "beam3",
+      "text": "aap kaise hain",
+      "output": "आप कैसे हैं।",
+      "ms": 411.63155699996423,
+      "peak_MiB": 1988.5859375
+    },
+    {
+      "direction": "r2i",
+      "level": "sentence",
+      "mode": "greedy",
+      "text": "aap kaise hain",
+      "output": "आप कैसे हैं।",
+      "ms": 402.0873790004771,
+      "peak_MiB": 1977.2666015625
+    },
+    {
+      "direction": "r2i",
+      "level": "sentence",
+      "mode": "greedy",
+      "text": "kal milte hain",
+      "output": "कल मिलते हैं",
+      "ms": 322.0638239999971,
+      "peak_MiB": 1977.33447265625
+    },
+    {
+      "direction": "r2i",
+      "level": "sentence",
+      "mode": "beam3",
+      "text": "kal milte hain",
+      "output": "कल मिलते हैं।",
+      "ms": 406.10450799977116,
+      "peak_MiB": 1988.86669921875
+    },
+    {
+      "direction": "r2i",
+      "level": "sentence",
+      "mode": "beam3",
+      "text": "mujhe paani chahiye",
+      "output": "आपको पानी चाहिए",
+      "ms": 407.340935999855,
+      "peak_MiB": 1989.1455078125
+    },
+    {
+      "direction": "r2i",
+      "level": "sentence",
+      "mode": "greedy",
+      "text": "mujhe paani chahiye",
+      "output": "आपको पानी चाहिए",
+      "ms": 323.5388660004901,
+      "peak_MiB": 1977.400390625
+    },
+    {
+      "direction": "r2i",
+      "level": "sentence",
+      "mode": "greedy",
+      "text": "aaj mausam achha hai",
+      "output": "आज मौसम अच्छा है।",
+      "ms": 483.10684799980663,
+      "peak_MiB": 1978.5341796875
+    },
+    {
+      "direction": "r2i",
+      "level": "sentence",
+      "mode": "beam3",
+      "text": "aaj mausam achha hai",
+      "output": "आज मौसम अच्छा है।",
+      "ms": 494.3908039995222,
+      "peak_MiB": 1989.705078125
+    },
+    {
+      "direction": "r2i",
+      "level": "sentence",
+      "mode": "beam3",
+      "text": "meri kitab kahan hai",
+      "output": "मेरी किताब कहाँ है।",
+      "ms": 485.5862229997001,
+      "peak_MiB": 1989.1455078125
+    },
+    {
+      "direction": "r2i",
+      "level": "sentence",
+      "mode": "greedy",
+      "text": "meri kitab kahan hai",
+      "output": "मेरी किताब कहाँ है।",
+      "ms": 477.4674939999386,
+      "peak_MiB": 1977.400390625
+    },
+    {
+      "direction": "i2r",
+      "level": "sentence",
+      "mode": "greedy",
+      "text": "मैं घर में हूँ।",
+      "output": "main ghar men hum.",
+      "ms": 479.1403809995245,
+      "peak_MiB": 1977.400390625
+    },
+    {
+      "direction": "i2r",
+      "level": "sentence",
+      "mode": "beam3",
+      "text": "मैं घर में हूँ।",
+      "output": "main ghar men hum.",
+      "ms": 489.19865700008813,
+      "peak_MiB": 1989.1455078125
+    },
+    {
+      "direction": "i2r",
+      "level": "sentence",
+      "mode": "beam3",
+      "text": "आप कैसे हैं",
+      "output": "aap kaise hain",
+      "ms": 407.71844499977306,
+      "peak_MiB": 1988.5859375
+    },
+    {
+      "direction": "i2r",
+      "level": "sentence",
+      "mode": "greedy",
+      "text": "आप कैसे हैं",
+      "output": "aap kaise hain",
+      "ms": 321.9901969996499,
+      "peak_MiB": 1977.2666015625
+    },
+    {
+      "direction": "i2r",
+      "level": "sentence",
+      "mode": "greedy",
+      "text": "कल मिलते हैं",
+      "output": "kal milte hain",
+      "ms": 403.2857470001545,
+      "peak_MiB": 1977.2666015625
+    },
+    {
+      "direction": "i2r",
+      "level": "sentence",
+      "mode": "beam3",
+      "text": "कल मिलते हैं",
+      "output": "kal milte hain",
+      "ms": 414.40441499980807,
+      "peak_MiB": 1988.5859375
+    },
+    {
+      "direction": "i2r",
+      "level": "sentence",
+      "mode": "beam3",
+      "text": "मुझे पानी चाहिए",
+      "output": "mujhe pani chahiye",
+      "ms": 489.4512209993991,
+      "peak_MiB": 1988.5859375
+    },
+    {
+      "direction": "i2r",
+      "level": "sentence",
+      "mode": "greedy",
+      "text": "मुझे पानी चाहिए",
+      "output": "mujhe pani chahiye",
+      "ms": 395.13788700060104,
+      "peak_MiB": 1977.2666015625
+    },
+    {
+      "direction": "i2r",
+      "level": "sentence",
+      "mode": "greedy",
+      "text": "आज मौसम अच्छा है",
+      "output": "aaj mausam accha hai",
+      "ms": 642.611092000152,
+      "peak_MiB": 1977.33447265625
+    },
+    {
+      "direction": "i2r",
+      "level": "sentence",
+      "mode": "beam3",
+      "text": "आज मौसम अच्छा है",
+      "output": "aaj mausam accha hai",
+      "ms": 648.1013339998754,
+      "peak_MiB": 1988.86669921875
+    },
+    {
+      "direction": "i2r",
+      "level": "sentence",
+      "mode": "beam3",
+      "text": "मेरी किताब कहाँ है",
+      "output": "Meri Kitab Kahan hai",
+      "ms": 574.578288000339,
+      "peak_MiB": 1988.86669921875
+    },
+    {
+      "direction": "i2r",
+      "level": "sentence",
+      "mode": "greedy",
+      "text": "मेरी किताब कहाँ है",
+      "output": "Meri Kitab Kahan hai",
+      "ms": 548.4661179998511,
+      "peak_MiB": 1977.33447265625
+    },
+    {
+      "direction": "i2r",
+      "level": "sentence",
+      "mode": "greedy",
+      "text": "मैं घर में हूँ।",
+      "output": "main ghar men hum.",
+      "ms": 478.69777100004285,
+      "peak_MiB": 1977.400390625
+    },
+    {
+      "direction": "i2r",
+      "level": "sentence",
+      "mode": "beam3",
+      "text": "मैं घर में हूँ।",
+      "output": "main ghar men hum.",
+      "ms": 483.30548699959763,
+      "peak_MiB": 1989.1455078125
+    },
+    {
+      "direction": "i2r",
+      "level": "sentence",
+      "mode": "beam3",
+      "text": "आप कैसे हैं",
+      "output": "aap kaise hain",
+      "ms": 417.839689000175,
+      "peak_MiB": 1988.5859375
+    },
+    {
+      "direction": "i2r",
+      "level": "sentence",
+      "mode": "greedy",
+      "text": "आप कैसे हैं",
+      "output": "aap kaise hain",
+      "ms": 326.08749700011685,
+      "peak_MiB": 1977.2666015625
+    },
+    {
+      "direction": "i2r",
+      "level": "sentence",
+      "mode": "greedy",
+      "text": "कल मिलते हैं",
+      "output": "kal milte hain",
+      "ms": 406.5599280002061,
+      "peak_MiB": 1977.2666015625
+    },
+    {
+      "direction": "i2r",
+      "level": "sentence",
+      "mode": "beam3",
+      "text": "कल मिलते हैं",
+      "output": "kal milte hain",
+      "ms": 411.09278600015386,
+      "peak_MiB": 1988.5859375
+    },
+    {
+      "direction": "i2r",
+      "level": "sentence",
+      "mode": "beam3",
+      "text": "मुझे पानी चाहिए",
+      "output": "mujhe pani chahiye",
+      "ms": 486.4237489991865,
+      "peak_MiB": 1988.5859375
+    },
+    {
+      "direction": "i2r",
+      "level": "sentence",
+      "mode": "greedy",
+      "text": "मुझे पानी चाहिए",
+      "output": "mujhe pani chahiye",
+      "ms": 401.9291959994007,
+      "peak_MiB": 1977.2666015625
+    },
+    {
+      "direction": "i2r",
+      "level": "sentence",
+      "mode": "greedy",
+      "text": "आज मौसम अच्छा है",
+      "output": "aaj mausam accha hai",
+      "ms": 640.3281379998589,
+      "peak_MiB": 1977.33447265625
+    },
+    {
+      "direction": "i2r",
+      "level": "sentence",
+      "mode": "beam3",
+      "text": "आज मौसम अच्छा है",
+      "output": "aaj mausam accha hai",
+      "ms": 678.8692489999448,
+      "peak_MiB": 1988.86669921875
+    },
+    {
+      "direction": "i2r",
+      "level": "sentence",
+      "mode": "beam3",
+      "text": "मेरी किताब कहाँ है",
+      "output": "Meri Kitab Kahan hai",
+      "ms": 567.6599650005301,
+      "peak_MiB": 1988.86669921875
+    },
+    {
+      "direction": "i2r",
+      "level": "sentence",
+      "mode": "greedy",
+      "text": "मेरी किताब कहाँ है",
+      "output": "Meri Kitab Kahan hai",
+      "ms": 551.3303440002346,
+      "peak_MiB": 1977.33447265625
+    }
+  ],
+  "summary": [
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "published",
+      "n": 24,
+      "median_ms": 503.64,
+      "p95_ms": 742.6,
+      "requests_per_second": 1.895,
+      "peak_MiB": 2111.6
+    },
+    {
+      "direction": "r2i",
+      "level": "word",
+      "mode": "no_expansion",
+      "n": 24,
+      "median_ms": 428.17,
+      "p95_ms": 507.39,
+      "requests_per_second": 2.427,
+      "peak_MiB": 2046.6
+    },
+    {
+      "direction": "i2r",
+      "level": "word",
+      "mode": "published",
+      "n": 24,
+      "median_ms": 424.74,
+      "p95_ms": 502.63,
+      "requests_per_second": 2.45,
+      "peak_MiB": 2046.6
+    },
+    {
+      "direction": "r2i",
+      "level": "sentence",
+      "mode": "greedy",
+      "n": 12,
+      "median_ms": 433.63,
+      "p95_ms": 489.14,
+      "requests_per_second": 2.42,
+      "peak_MiB": 1978.5
+    },
+    {
+      "direction": "r2i",
+      "level": "sentence",
+      "mode": "beam3",
+      "n": 12,
+      "median_ms": 464.78,
+      "p95_ms": 498.81,
+      "requests_per_second": 2.212,
+      "peak_MiB": 1989.7
+    },
+    {
+      "direction": "i2r",
+      "level": "sentence",
+      "mode": "greedy",
+      "n": 12,
+      "median_ms": 442.63,
+      "p95_ms": 642.61,
+      "requests_per_second": 2.145,
+      "peak_MiB": 1977.4
+    },
+    {
+      "direction": "i2r",
+      "level": "sentence",
+      "mode": "beam3",
+      "n": 12,
+      "median_ms": 487.81,
+      "p95_ms": 678.87,
+      "requests_per_second": 1.977,
+      "peak_MiB": 1989.1
+    }
+  ]
+}
