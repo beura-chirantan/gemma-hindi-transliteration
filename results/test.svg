@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" role="img" aria-label="Hindi test percentages for original and fine-tuned Gemma. Exact scores in the README table.">
+<rect width="880" height="360" rx="12" fill="#f5f8fb"/>
+<g font-family="sans-serif" font-size="15" fill="#183047">
+<text x="20" y="30" fill="#183047">Dakshina Hindi · Test (%)</text>
+<text x="534" y="30" fill="#64748b">Original Gemma</text>
+<text x="689" y="30" fill="#007368">Fine-tuned system</text>
+<text x="20" y="68" fill="#183047">Roman → Hindi</text>
+<text x="20" y="101" fill="#183047">Word accuracy ↑</text>
+<rect x="20" y="106" width="20.90" height="11" rx="3" fill="#64748b"/>
+<text x="46.895992" y="117" fill="#64748b">6.15</text>
+<rect x="20" y="122" width="147.57" height="11" rx="3" fill="#007368"/>
+<text x="173.5731648" y="133" fill="#007368">43.40</text>
+<text x="20" y="167" fill="#183047">Word CER ↓</text>
+<rect x="20" y="172" width="318.89" height="11" rx="3" fill="#64748b"/>
+<text x="344.889655" y="183" fill="#64748b">93.79</text>
+<rect x="20" y="188" width="66.59" height="11" rx="3" fill="#007368"/>
+<text x="92.58744279999999" y="199" fill="#007368">19.58</text>
+<text x="20" y="233" fill="#183047">Sentence WER ↓</text>
+<rect x="20" y="238" width="322.13" height="11" rx="3" fill="#64748b"/>
+<text x="348.1298244" y="249" fill="#64748b">94.74</text>
+<rect x="20" y="254" width="100.64" height="11" rx="3" fill="#007368"/>
+<text x="126.6446682" y="265" fill="#007368">29.60</text>
+<text x="20" y="299" fill="#183047">Sentence CER ↓</text>
+<rect x="20" y="304" width="278.95" height="11" rx="3" fill="#64748b"/>
+<text x="304.9517522" y="315" fill="#64748b">82.04</text>
+<rect x="20" y="320" width="64.33" height="11" rx="3" fill="#007368"/>
+<text x="90.3302066" y="331" fill="#007368">18.92</text>
+<text x="450" y="68" fill="#183047">Hindi → Roman</text>
+<text x="450" y="101" fill="#183047">Word accuracy ↑</text>
+<rect x="450" y="106" width="46.51" height="11" rx="3" fill="#64748b"/>
+<text x="502.512" y="117" fill="#64748b">13.68</text>
+<rect x="450" y="122" width="237.18" height="11" rx="3" fill="#007368"/>
+<text x="693.184" y="133" fill="#007368">69.76</text>
+<text x="450" y="167" fill="#183047">Word CER ↓</text>
+<rect x="450" y="172" width="192.89" height="11" rx="3" fill="#64748b"/>
+<text x="648.8897044" y="183" fill="#64748b">56.73</text>
+<rect x="450" y="188" width="25.03" height="11" rx="3" fill="#007368"/>
+<text x="481.032687" y="199" fill="#007368">7.36</text>
+<text x="450" y="233" fill="#183047">Sentence WER ↓</text>
+<rect x="450" y="238" width="287.40" height="11" rx="3" fill="#64748b"/>
+<text x="743.4018334" y="249" fill="#64748b">84.53</text>
+<rect x="450" y="254" width="124.58" height="11" rx="3" fill="#007368"/>
+<text x="580.578907" y="265" fill="#007368">36.64</text>
+<text x="450" y="299" fill="#183047">Sentence CER ↓</text>
+<rect x="450" y="304" width="202.65" height="11" rx="3" fill="#64748b"/>
+<text x="658.6509072" y="315" fill="#64748b">59.60</text>
+<rect x="450" y="320" width="51.27" height="11" rx="3" fill="#007368"/>
+<text x="507.2658324" y="331" fill="#007368">15.08</text>
+</g></svg>
