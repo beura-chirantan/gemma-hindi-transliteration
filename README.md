@@ -73,6 +73,8 @@ flowchart TD
 
 ### Decoding and evaluation
 
+[Word decoding ablation](docs/DECODING.md) compares individual scoring features on 6,821 validation inputs.
+
 For words, five-beam search produces candidate spellings. Roman-to-Hindi decoding also proposes single vowel-sign edits. A combination of spelling similarity, beam rank and Gemma’s own token probabilities selects **one answer**. Scoring weights are fitted on development data only.
 
 For sentences, the prompt supplies the entire message so Gemma can use neighboring words to resolve ambiguity. Both models use greedy sentence decoding. The [evaluation protocol](docs/EVALUATION.md) covers the shared test inputs, references and metrics.
