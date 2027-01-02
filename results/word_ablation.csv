@@ -1,0 +1,15 @@
+direction,decoder,inputs,correct,accuracy_pct,cer_pct,full_fixes,full_regressions
+i2r,first_beam,2500,1604,64.16,9.417,222,97
+i2r,no_consonants,2500,1721,68.84,7.274,17,9
+i2r,no_vowel_features,2500,1609,64.36,9.418,207,87
+i2r,no_forward_score,2500,1705,68.2,7.229,59,35
+i2r,no_rank_cost,2500,1672,66.88,7.615,147,90
+i2r,no_expansion,2500,1729,69.16,7.147,0,0
+i2r,full,2500,1729,69.16,7.147,0,0
+r2i,first_beam,4321,1572,36.38,25.112,457,154
+r2i,no_consonants,4321,1868,43.231,19.274,10,3
+r2i,no_vowel_features,4321,1584,36.658,24.844,429,138
+r2i,no_forward_score,4321,1838,42.536,19.36,160,123
+r2i,no_rank_cost,4321,1831,42.374,19.294,200,156
+r2i,no_expansion,4321,1875,43.393,19.168,1,1
+r2i,full,4321,1875,43.393,19.159,0,0
