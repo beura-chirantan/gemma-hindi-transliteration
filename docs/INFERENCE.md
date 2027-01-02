@@ -1,5 +1,7 @@
 # Inference guide
 
+[Latency and GPU memory benchmark](LATENCY.md)
+
 [Project overview](../README.md) · [Python API](../hindi/inference.py) · [Frozen coefficients](../hindi/weights.json)
 
 ## Decoding
