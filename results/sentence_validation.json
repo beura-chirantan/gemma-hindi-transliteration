@@ -1,0 +1,22 @@
+{
+  "split": "Hindi validation",
+  "pairs": 500,
+  "metrics": {
+    "r2i_beam1": {
+      "wer": 28.451,
+      "cer": 18.1
+    },
+    "r2i_beam3": {
+      "wer": 26.939,
+      "cer": 17.054
+    },
+    "i2r_beam1": {
+      "wer": 33.83,
+      "cer": 13.291
+    },
+    "i2r_beam3": {
+      "wer": 33.55,
+      "cer": 12.638
+    }
+  }
+}
