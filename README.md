@@ -2,6 +2,10 @@
 
 The fine-tuned model converts Romanized Hindi to Devanagari and back. Both directions share one adapter trained with low-rank adaptation (LoRA). The prompt specifies the source script, target script and input level.
 
+**[Open the interactive demo in Colab](https://colab.research.google.com/github/beura-chirantan/gemma-hindi-transliteration/blob/submission-ready/notebooks/04_demo.ipynb)** · [Hugging Face model](https://huggingface.co/chiruuuu/gemma-3-1b-hindi-transliteration)
+
+Choose a T4 GPU and run all cells with a Hugging Face read token authorized for Gemma. The notebook downloads the adapter automatically.
+
 [Preprocessing](docs/PREPROCESSING.md) · [Training](docs/TRAINING.md) · [Inference](docs/INFERENCE.md) · [Evaluation](docs/EVALUATION.md) · [Model card](docs/MODEL_CARD.md) · [Demo](notebooks/04_demo.ipynb)
 
 **Start without a GPU.** Open the [preprocessing walkthrough](notebooks/00_preprocessing.ipynb) to see the inputs, transformations and split checks. Its worked examples run with Python alone.
@@ -79,14 +83,14 @@ For sentences, the prompt supplies the entire message so Gemma can use neighbori
 
 ## Quick start
 
-Use Python 3.10 or newer, a CUDA GPU and an account with access to [Gemma 3 1B IT](https://huggingface.co/google/gemma-3-1b-it). Place `Hindi_Gemma_adapter.zip` beside the project directory. Run these commands from the project root. Skip login if the environment already provides `HF_TOKEN`.
+Use Python 3.10 or newer, a CUDA GPU and an account with access to [Gemma 3 1B IT](https://huggingface.co/google/gemma-3-1b-it). From the repository root, install the package and authenticate. Skip login if HF_TOKEN is already set.
 
 ```bash
 python -m pip install -e .
 hf auth login
-python scripts/prepare_adapter.py ../Hindi_Gemma_adapter.zip
-python -m hindi.inference "namaste" --direction r2i --level word --adapter weights/selected
-python -m hindi.inference "मैं घर में हूँ।" --direction i2r --level sentence --adapter weights/selected
+export GEMMA_ADAPTER=chiruuuu/gemma-3-1b-hindi-transliteration
+python -m hindi.inference "namaste" --direction r2i --level word --adapter "$GEMMA_ADAPTER"
+python -m hindi.inference "मैं घर में हूँ।" --direction i2r --level sentence --adapter "$GEMMA_ADAPTER"
 ```
 
 The [inference guide](docs/INFERENCE.md) covers the Python API, loading a model repository directly and running the Gradio demo.
