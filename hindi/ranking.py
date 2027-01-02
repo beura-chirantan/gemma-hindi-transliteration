@@ -23,12 +23,12 @@ def matra_variants(word):
                 yield word[:j] + "ा" + word[j:]
 
 
-def expand_beams(direction, beams):
+def expand_beams(direction, beams, *, expand_matras=True):
     """Map spelling to (zero-based rank, expanded). Original beams take priority."""
     pool = {}
     for i, raw in enumerate(beams):
         pool.setdefault(norm(raw), (i, False))
-    if direction == "r2i":
+    if direction == "r2i" and expand_matras:
         for p, (i, _) in list(pool.items()):
             for new in matra_variants(p):
                 if new:

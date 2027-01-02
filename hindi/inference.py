@@ -10,7 +10,14 @@ from .ranking import expand_beams, rank_word
 class Transliterator:
     """Load once. Passing an adapter enables the frozen V7 word decoder."""
 
-    def __init__(self, adapter=None):
+    sentence_beams = 1
+    expand_matras = True
+
+    def __init__(self, adapter=None, *, sentence_beams=1, expand_matras=True):
+        self.expand_matras = expand_matras
+        if sentence_beams not in (1, 3):
+            raise ValueError("Sentence beam width must be 1 or 3")
+        self.sentence_beams = sentence_beams
         self.tokenizer, self.model = load_model(adapter)
         self.use_v7 = bool(adapter)
 
@@ -19,12 +26,16 @@ class Transliterator:
         if not sources:
             return []
         texts = [prompt(CONFIG, direction, level, s) for s in sources]
+        if level == "sentence" and self.sentence_beams == 3:
+            # Generation groups each input's candidates in descending beam score order.
+            return generate(self.tokenizer, self.model, texts, beams=3)[::3]
         if not self.use_v7 or level == "sentence":
             return generate(self.tokenizer, self.model, texts)
         width = 5
         beams = generate(self.tokenizer, self.model, texts, width)
         pools = [
-            expand_beams(direction, beams[i : i + width]) for i in range(0, len(beams), width)
+            expand_beams(direction, beams[i : i + width], expand_matras=self.expand_matras)
+            for i in range(0, len(beams), width)
         ]
         jobs = [(text, p) for text, pool in zip(texts, pools, strict=True) for p in pool]
         scores = {}
@@ -54,8 +65,15 @@ def main():
     parser.add_argument(
         "--adapter", help="V7 adapter directory or HF ID. Omit for original Gemma."
     )
+    parser.add_argument("--sentence-beams", type=int, choices=[1, 3], default=1)
+    parser.add_argument("--no-matra-expansion", action="store_true")
     args = parser.parse_args()
-    print(Transliterator(args.adapter).predict(args.text, args.direction, args.level))
+    engine = Transliterator(
+        args.adapter,
+        sentence_beams=args.sentence_beams,
+        expand_matras=not args.no_matra_expansion,
+    )
+    print(engine.predict(args.text, args.direction, args.level))
 
 
 if __name__ == "__main__":

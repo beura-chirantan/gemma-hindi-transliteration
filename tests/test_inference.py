@@ -11,6 +11,23 @@ from hindi.ranking import expand_beams, rank_word
 
 
 class InferenceTests(unittest.TestCase):
+    def test_fast_word_mode(self):
+        self.assertIn("काल", expand_beams("r2i", ["कल"]))
+        self.assertEqual(list(expand_beams("r2i", ["कल", "कल"], expand_matras=False)), ["कल"])
+
+    def test_sentence_beams(self):
+        with (
+            patch("hindi.inference.load_model", return_value=(None, None)),
+            patch(
+                "hindi.inference.generate", return_value=["a", "b", "c", "d", "e", "f"]
+            ) as gen,
+        ):
+            engine = Transliterator("adapter", sentence_beams=3)
+            self.assertEqual(engine.predict_batch("i2r", "sentence", ["घर", "कल"]), ["a", "d"])
+            self.assertEqual(gen.call_args.kwargs["beams"], 3)
+        with self.assertRaises(ValueError):
+            Transliterator(sentence_beams=0)
+
     def test_prompt_mask(self):
         with patch("hindi.model.chat_ids", side_effect=[[3, 4], [3, 4, 5, 6]]):
             self.assertEqual(

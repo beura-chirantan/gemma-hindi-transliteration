@@ -87,3 +87,18 @@ Simplified exact match compares the source and proposed output after phonetic no
 | GPU runs out of memory | Close other model instances and run one input at a time. |
 | Output differs from the adapter alone | Use the project’s inference API so word requests include expansion and reranking. |
 | Incorrect username or inflection | Inspect the full output before use. The model does not guarantee identifier or meaning preservation. |
+
+## Sentence decoding experiment
+
+On the same [500 held-out Hindi development pairs](../results/sentence_validation.json), three-beam generation returned the highest-ranked sentence for each input. All values are percentages. Lower is better.
+
+| Direction | Greedy WER | Three-beam WER | Greedy CER | Three-beam CER |
+|---|---:|---:|---:|---:|
+| Roman → Hindi | 28.451 | 26.939 | 18.100 | 17.054 |
+| Hindi → Roman | 33.830 | 33.550 | 13.291 | 12.638 |
+
+The largest change was a 1.512 percentage point reduction in Roman → Hindi WER. The reverse direction improved by 0.280 points. These aggregate scores do not establish statistical significance or latency cost. Greedy decoding remains the default used for the official test comparison. Word ranking is unchanged.
+
+```bash
+python -m hindi.inference "main ghar mein hoon" --direction r2i --level sentence --sentence-beams 3 --adapter chiruuuu/gemma-3-1b-hindi-transliteration
+```
