@@ -4,7 +4,7 @@ import argparse
 
 from .model import generate, likelihoods, load_model
 from .prompts import CONFIG, prompt
-from .ranking import expand_beams, rank_word
+from .ranking import SPELLING_WEIGHT, expand_beams, rank_word
 
 
 class Transliterator:
@@ -12,8 +12,10 @@ class Transliterator:
 
     sentence_beams = 1
     expand_matras = True
+    spelling = False
 
-    def __init__(self, adapter=None, *, sentence_beams=1, expand_matras=True):
+    def __init__(self, adapter=None, *, sentence_beams=1, expand_matras=True, spelling=False):
+        self.spelling = spelling
         self.expand_matras = expand_matras
         if sentence_beams not in (1, 3):
             raise ValueError("Sentence beam width must be 1 or 3")
@@ -45,7 +47,13 @@ class Transliterator:
                 zip(batch, likelihoods(self.tokenizer, self.model, batch), strict=True)
             )
         return [
-            rank_word(direction, src, pool, {p: scores[text, p] for p in pool})
+            rank_word(
+                direction,
+                src,
+                pool,
+                {p: scores[text, p] for p in pool},
+                spelling_weight=SPELLING_WEIGHT[direction] if self.spelling else 0,
+            )
             for src, text, pool in zip(sources, texts, pools, strict=True)
         ]
 
@@ -67,9 +75,13 @@ def main():
     )
     parser.add_argument("--sentence-beams", type=int, choices=[1, 3], default=1)
     parser.add_argument("--no-matra-expansion", action="store_true")
+    parser.add_argument(
+        "--spelling", action="store_true", help="Experimental word spelling reranking"
+    )
     args = parser.parse_args()
     engine = Transliterator(
         args.adapter,
+        spelling=args.spelling,
         sentence_beams=args.sentence_beams,
         expand_matras=not args.no_matra_expansion,
     )

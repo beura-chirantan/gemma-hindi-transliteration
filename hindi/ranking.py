@@ -5,7 +5,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from .data import norm
-from .phonetics import similarities
+from .phonetics import similarities, spelling_feature
 
 MATRAS = {"ि": "ी", "ी": "ि", "ु": "ू", "ू": "ु", "ा": ""}
 
@@ -56,7 +56,10 @@ WEIGHTS = {
 }
 
 
-def rank_word(direction, source, candidates, likelihoods):
+SPELLING_WEIGHT = {"r2i": 1.0, "i2r": 1.5}
+
+
+def rank_word(direction, source, candidates, likelihoods, *, spelling_weight=0):
     """Select one spelling. Ties keep the earliest candidate in beam order."""
     weights = WEIGHTS[direction]
 
@@ -65,9 +68,13 @@ def rank_word(direction, source, candidates, likelihoods):
         native, roman = (
             (candidate, norm(source)) if direction == "r2i" else (norm(source), candidate)
         )
-        return candidate_score(
+        base = candidate_score(
             weights, rank, expanded, similarities(native, roman), likelihoods[candidate]
         )
+
+        if spelling_weight:
+            return base + spelling_weight * spelling_feature(direction, native, roman)
+        return base
 
     return max(candidates, key=score)
 

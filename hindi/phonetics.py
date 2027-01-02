@@ -46,13 +46,13 @@ def normalize_roman(s):
     return s.replace("ee", "ii").replace("oo", "uu")
 
 
-def romanize(word, keep_schwa):
+def romanize(word, keep_schwa, *, mapping=consonants):
     chars = unicodedata.normalize("NFD", word).replace("़", "")
     parts = []
     for i, ch in enumerate(chars):
         nxt = chars[i + 1 : i + 2]
-        if ch in consonants:
-            parts.append(consonants[ch])
+        if ch in mapping:
+            parts.append(mapping[ch])
             if keep_schwa and nxt and nxt != "्" and nxt not in matras:
                 parts.append("a")
         elif ch in "ंँ":
@@ -82,3 +82,44 @@ def similarities(native, roman):
     short_match = sim(collapse_vowels(with_schwa), collapse_vowels(target))
     exact = float(bool(with_schwa) and collapse_vowels(with_schwa) == collapse_vowels(target))
     return consonant, literal, short_match, exact
+
+
+DIGRAPHS = {
+    "kh": "ख",
+    "gh": "घ",
+    "jh": "झ",
+    "th": "थठ",
+    "dh": "धढ",
+    "bh": "भ",
+    "sh": "शष",
+    "ch": "चछ",
+    "ph": "फ",
+}
+DETAILED = {
+    **consonants,
+    **dict(
+        zip("खघछझठढथधफभशषच", "kh gh chh jh th dh th dh ph bh sh sh ch".split(), strict=True)
+    ),
+}
+
+
+def spelling_feature(direction, native, roman):
+    """Reward explicit Roman cues or compare a more detailed Roman rendering."""
+    if direction == "r2i":
+        return sum(
+            pair in roman and any(c in native for c in letters)
+            for pair, letters in DIGRAPHS.items()
+        )
+
+    def clean(text):
+        return collapse_vowels(
+            text.replace("ee", "ii")
+            .replace("oo", "uu")
+            .replace("w", "v")
+            .replace("chh", "ch")
+            .replace("ph", "f")
+        )
+
+    expected = clean(romanize(native, True, mapping=DETAILED))
+    actual = clean(roman)
+    return 1 - distance(expected, actual) / max(len(expected), len(actual), 1)
