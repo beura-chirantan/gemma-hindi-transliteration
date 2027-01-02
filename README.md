@@ -23,6 +23,10 @@ The test includes 4,442 Roman inputs, 2,500 Devanagari inputs and 5,000 sentence
 
 Word accuracy accepts any listed reference. Scoring normalizes Unicode to NFC, ignores case, collapses whitespace and preserves punctuation. Lower character error rate (CER) and word error rate (WER) indicate better performance.
 
+![Original and fine-tuned test results by direction](results/test.svg)
+
+[Validation accuracy, error analysis and inference speed](docs/BENCHMARKS.md)
+
 ## Repository guide
 
 | Task | Notebook | Source |
