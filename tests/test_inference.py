@@ -11,6 +11,10 @@ from hindi.ranking import expand_beams, rank_word
 
 
 class InferenceTests(unittest.TestCase):
+    def test_fast_word_mode(self):
+        self.assertIn("काल", expand_beams("r2i", ["कल"]))
+        self.assertEqual(list(expand_beams("r2i", ["कल", "कल"], expand_matras=False)), ["कल"])
+
     def test_sentence_beams(self):
         with (
             patch("hindi.inference.load_model", return_value=(None, None)),
